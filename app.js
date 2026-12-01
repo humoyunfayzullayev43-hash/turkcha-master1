@@ -7,7 +7,7 @@ const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { cons
 const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2600); };
 const stat = (l, v) => `<div class="stat"><span>${l}</span><b>${v}</b></div>`;
 const toWord = r => ({ id: uid(), tr: r.tr, uz: r.uz, right: 0, wrong: 0, ok: false, last: 0 });
-let curId = null, curTr = '', revealed = false, soundOn = true;
+let curId = null, curTr = '', revealed = false, soundOn = true, frontMode = 'uz';
 
 // ---------- Dexie (IndexedDB) ----------
 const dx = new Dexie('turkcha');
@@ -248,15 +248,18 @@ async function renderStudy(id) {
   const w = d.words.find(x => x.id === s.queue[0]);
   if (!w) { s.queue.shift(); await DB.save(d); return renderStudy(id); }
   curTr = w.tr; revealed = false;
+  const mode = frontMode === 'mix' ? (Math.random() < 0.5 ? 'uz' : 'tr') : frontMode;
+  const fWord = mode === 'uz' ? w.uz : w.tr, bWord = mode === 'uz' ? w.tr : w.uz;
+  const fLang = mode === 'uz' ? 'O‘ZBEKCHA' : 'TURKCHA', bLang = mode === 'uz' ? 'TURKCHA' : 'O‘ZBEKCHA';
   const pct = Math.round((s.roundTotal - s.queue.length) / s.roundTotal * 100);
   app.innerHTML = `<section class="study">
     <div class="progress"><span style="width:${pct}%"></span></div>
     <p class="muted">Aylanish ${s.round} · Qolgan: ${s.queue.length} · ✓ ${s.correct} · ✕ ${s.wrong}</p>
     <div class="card" id="card" data-act="flip">
-      <div class="front"><small>O‘ZBEKCHA</small><h2>${esc(w.uz)}</h2><span class="muted">Turkchasini eslang...</span></div>
-      <div class="back"><small>TURKCHA</small><h2>${esc(w.tr)}</h2></div>
+      <div class="front"><small>${fLang}</small><h2>${esc(fWord)}</h2><span class="muted">${mode === 'uz' ? 'Turkchasini eslang...' : 'O‘zbekchasini eslang...'}</span></div>
+      <div class="back"><small>${bLang}</small><h2>${esc(bWord)}</h2></div>
     </div>
-    <div class="row center" style="justify-content:center"><button class="ghost" data-act="flip">JAVOBNI KO‘RISH</button><button class="ghost" data-act="speak">🔊</button><button class="ghost" data-act="sound-toggle">${soundOn ? '🔊 Avto ovoz: yoqiq' : '🔇 Avto ovoz: o‘chiq'}</button><button class="ghost" id="bnext" data-act="next" disabled>Keyingi →</button></div>
+    <div class="row center" style="justify-content:center"><button class="ghost" data-act="flip">JAVOBNI KO‘RISH</button><button class="ghost" data-act="speak">🔊</button><button class="ghost" data-act="sound-toggle">${soundOn ? '🔊 Avto ovoz: yoqiq' : '🔇 Avto ovoz: o‘chiq'}</button><select id="fmode" class="fsel" title="Kartochka boshida qaysi til chiqsin"><option value="uz" ${frontMode === 'uz' ? 'selected' : ''}>Boshida: O‘zbekcha</option><option value="tr" ${frontMode === 'tr' ? 'selected' : ''}>Boshida: Turkcha</option><option value="mix" ${frontMode === 'mix' ? 'selected' : ''}>Boshida: Aralash</option></select><button class="ghost" id="bnext" data-act="next" disabled>Keyingi →</button></div>
     <div class="answers" style="margin-top:18px"><button class="ok" id="bok" data-act="right" disabled>✓ TO‘G‘RI</button><button class="bad" id="bbad" data-act="wrong" disabled>✕ NOTO‘G‘RI</button></div>
     <p class="muted small center">Klaviatura: Space — javob, 1 — to‘g‘ri, 2 — noto‘g‘ri · <a href="#/">To‘xtatish</a> (progress saqlanadi)</p>
   </section>`;
@@ -449,6 +452,7 @@ document.addEventListener('click', async e => {
     if (a === 'wrong') return answer(false);
     if (a === 'speak') return speak(curTr);
     if (a === 'next') return postpone();
+    if (a === 'front-mode') { frontMode = { uz: 'tr', tr: 'mix', mix: 'uz' }[frontMode]; await DB.setMeta({ id: 'front', v: frontMode }); return route(); }
     if (a === 'sound-toggle') { await setSound(!soundOn); toast(soundOn ? 'Avto ovoz yoqildi' : 'Avto ovoz o‘chirildi'); return; }
     if (a === 'start') return startSession(el.dataset.mode);
     if (a === 'reset') return resetDeck();
@@ -527,6 +531,11 @@ document.addEventListener('click', async e => {
   } catch (err) { console.error(err); toast('Xatolik: ' + err.message); }
 });
 
+document.addEventListener('change', async e => {
+  if (e.target.id !== 'fmode') return;
+  frontMode = e.target.value; await DB.setMeta({ id: 'front', v: frontMode }); route();
+});
+
 document.addEventListener('keydown', e => {
   if (!$('#card') || e.target.matches('input,textarea')) return;
   if (e.code === 'Space') { e.preventDefault(); flip(); }
@@ -537,5 +546,6 @@ document.addEventListener('keydown', e => {
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 initTheme().then(async () => {
-  const snd = await DB.meta('sound'); soundOn = snd ? snd.v : true; updSound(); route();
+  const snd = await DB.meta('sound'); soundOn = snd ? snd.v : true; updSound();
+  const fm = await DB.meta('front'); frontMode = fm ? fm.v : 'uz'; route();
 });
