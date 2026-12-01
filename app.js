@@ -358,12 +358,17 @@ function renderBackup() {
 // ---------- Actions ----------
 function flip() { if (revealed) return; revealed = true; $('#card')?.classList.add('flipped'); if (soundOn) speak(curTr); $('#bok').disabled = false; $('#bbad').disabled = false; $('#bnext').disabled = false; }
 let utter = null, warnedVoice = false;
+function playOnline(t) {
+  const a = new Audio('https://translate.google.com/translate_tts?ie=UTF-8&tl=tr&client=tw-ob&q=' + encodeURIComponent(t));
+  a.play().catch(() => toast('Ovoz chiqmadi. Internet yoki brauzer ruxsatini tekshiring'));
+}
 function speak(t) {
-  if (!('speechSynthesis' in window) || !t) return toast('Ovoz qo‘llab-quvvatlanmaydi');
+  if (!t) return;
+  if (!('speechSynthesis' in window)) return playOnline(t);
   const go = () => {
     const vs = speechSynthesis.getVoices();
     const v = vs.find(x => /^tr/i.test(x.lang));
-    if (!v && !warnedVoice && vs.length) { warnedVoice = true; toast('Turkcha ovoz topilmadi. Telefon/kompyuter sozlamasidan Turkcha ovoz yuklang'); }
+    if (!v) return playOnline(t);
     const u = new SpeechSynthesisUtterance(t);
     u.lang = 'tr-TR'; u.rate = 0.9; if (v) u.voice = v;
     utter = u;
@@ -544,6 +549,7 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'ArrowRight' && revealed) postpone();
 });
 
+if ('speechSynthesis' in window) { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => {}; }
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 initTheme().then(async () => {
   const snd = await DB.meta('sound'); soundOn = snd ? snd.v : true; updSound();
