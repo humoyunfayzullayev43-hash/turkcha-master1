@@ -76,3 +76,7 @@ tr.err td{color:var(--bad)}tr.warn td{color:#d97706}
 .unit h3{margin-top:0}
 .level{text-decoration:none;color:var(--text);display:block}
 .level .btn{margin-top:10px}
+
+.credit{text-align:center;color:var(--muted);font-size:13px;padding:18px 12px 26px}
+.credit a{color:var(--acc);font-weight:600;text-decoration:none}
+.credit a:hover{text-decoration:underline}
