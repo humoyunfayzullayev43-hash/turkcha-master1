@@ -6074,11 +6074,11 @@
       },
       {
        "tr": "Araç",
-       "uz": "transport vositasi, vosita."
+       "uz": "transport vositasi, vosita"
       },
       {
        "tr": "Arıza",
-       "uz": "xato, (buzilish holati)"
+       "uz": "xato, buzilish holati"
       },
       {
        "tr": "Bedel",
@@ -6102,11 +6102,11 @@
       },
       {
        "tr": "Büyüleyici",
-       "uz": "kattalashtiradigan."
+       "uz": "kattalashtiradigan"
       },
       {
        "tr": "Civar",
-       "uz": "atrof (çevre-atrof)"
+       "uz": "atrof"
       },
       {
        "tr": "Çöp",
@@ -6126,7 +6126,7 @@
       },
       {
        "tr": "Depozito",
-       "uz": "depozit (kamissiyoniskiy)"
+       "uz": "depozit"
       },
       {
        "tr": "Doğalgaz",
@@ -6146,7 +6146,7 @@
       },
       {
        "tr": "Emlak",
-       "uz": "köchmas mulk"
+       "uz": "ko‘chmas mulk"
       },
       {
        "tr": "Endişeli",
@@ -6174,7 +6174,7 @@
       },
       {
        "tr": "Garip",
-       "uz": "ğalati"
+       "uz": "g‘alati"
       },
       {
        "tr": "Günlük",
@@ -6238,11 +6238,11 @@
       },
       {
        "tr": "kiralık",
-       "uz": "ijaraga"
+       "uz": "ijaraga beriladigan"
       },
       {
        "tr": "kombi",
-       "uz": "kombi (uy va shu suvini"
+       "uz": "kombi (uy va suvni isitish moslamasi)"
       },
       {
        "tr": "konum",
@@ -6254,7 +6254,7 @@
       },
       {
        "tr": "lavabo",
-       "uz": "qöl"
+       "uz": "qo‘l yuviladigan joy"
       },
       {
        "tr": "lüks",
@@ -6322,7 +6322,7 @@
       },
       {
        "tr": "sigorta",
-       "uz": "suğurta, (elektr avtomati)"
+       "uz": "suğurta (elektr avtomati)"
       },
       {
        "tr": "sözleşme",
@@ -6350,7 +6350,7 @@
       },
       {
        "tr": "tuhaf",
-       "uz": "ğalati"
+       "uz": "g‘alati"
       },
       {
        "tr": "tüketim",
@@ -6358,7 +6358,7 @@
       },
       {
        "tr": "ulaşım",
-       "uz": "transport, ulashish yöli"
+       "uz": "transport, ulashish yo‘li"
       },
       {
        "tr": "uygun",
@@ -6406,7 +6406,7 @@
       },
       {
        "tr": "atıştırmak",
-       "uz": "aperatif"
+       "uz": "yengilgina yeb olmoq"
       },
       {
        "tr": "ayırmak",
@@ -6426,19 +6426,19 @@
       },
       {
        "tr": "bozulmak",
-       "uz": "aynımoq"
+       "uz": "aynımoq, buzilmoq"
       },
       {
        "tr": "burkmak",
-       "uz": "paylarning"
+       "uz": "shikastlanmoq, lat yemoq"
       },
       {
        "tr": "değerlendirmek",
-       "uz": "qadrlantirmoq"
+       "uz": "qadrlantirmoq, baholash"
       },
       {
-       "tr": "çekmek",
-       "uz": "boshqalarni"
+       "tr": "dikkat çekmek",
+       "uz": "diqqatini jalb qilmoq"
       },
       {
        "tr": "doldurmak",
@@ -6450,7 +6450,7 @@
       },
       {
        "tr": "fışkırmak",
-       "uz": "otilib chiqmoq, fishqirib"
+       "uz": "otilib chiqmoq"
       },
       {
        "tr": "harcamak",
@@ -6466,7 +6466,7 @@
       },
       {
        "tr": "karşılaşmak",
-       "uz": "uchrashib"
+       "uz": "uchrashib qolmoq, qarshilashmoq"
       },
       {
        "tr": "kopmak",
@@ -6474,11 +6474,11 @@
       },
       {
        "tr": "kurtulmak",
-       "uz": "qutilmoq, ozod bölmoq"
+       "uz": "qutilmoq, ozod bo‘lmoq"
       },
       {
        "tr": "önermek",
-       "uz": "taklif"
+       "uz": "taklif qilmoq, tavsiya qilmoq"
       },
       {
        "tr": "patlamak",
@@ -6498,11 +6498,11 @@
       },
       {
        "tr": "söndürmek",
-       "uz": "södiqmoq, öchirmoq"
+       "uz": "o‘chirmoq"
       },
       {
-       "tr": "etmek",
-       "uz": "taqib"
+       "tr": "takip etmek",
+       "uz": "taqib qilmoq, kuzatmoq"
       },
       {
        "tr": "tartışmak",
@@ -6510,15 +6510,15 @@
       },
       {
        "tr": "telaşlanmak",
-       "uz": "xovotir"
+       "uz": "xovotir olmoq, tashvishlanmoq"
       },
       {
-       "tr": "etmek",
-       "uz": "tanmaloq"
+       "tr": "tercih etmek",
+       "uz": "tanlamoq, maqul ko‘rmoq"
       },
       {
-       "tr": "etmek",
-       "uz": "taslim"
+       "tr": "teslim etmek",
+       "uz": "taslim qilmoq, topshirmoq"
       },
       {
        "tr": "tıkanmak",
@@ -6526,15 +6526,15 @@
       },
       {
        "tr": "uğraşmak",
-       "uz": "öralashmoq"
+       "uz": "öralashmoq, ovora bo‘lmoq"
       },
       {
        "tr": "yadırgamak",
-       "uz": "ğalati bölib qolmoq"
+       "uz": "g‘alati deb bilmoq"
       },
       {
        "tr": "yansıtmak",
-       "uz": "aks etirmoq"
+       "uz": "aks ettirmoq"
       },
       {
        "tr": "yardımcı olmak",
@@ -6542,19 +6542,19 @@
       },
       {
        "tr": "yığmak",
-       "uz": "toplamoq, yiğmoq"
+       "uz": "toplamoq, yig‘moq"
       },
       {
        "tr": "zenginleşmek",
        "uz": "boyimoq"
       },
       {
-       "tr": "yemek",
-       "uz": "minğirlab"
+       "tr": "başının etini yemek",
+       "uz": "boshini og‘ritib yubormoq"
       },
       {
        "tr": "kalbini fethetmek",
-       "uz": "yuragini zabt"
+       "uz": "yuragini zabt qilmoq"
       }
      ]
     },
@@ -6567,7 +6567,7 @@
       },
       {
        "tr": "Esnek",
-       "uz": "moslashuvchan"
+       "uz": "moslashuvchan, egiluvchan"
       },
       {
        "tr": "Metabolizma",
@@ -6587,7 +6587,7 @@
       },
       {
        "tr": "etkileyici",
-       "uz": "tasir ötqazadigan, tasir"
+       "uz": "ta’sir ötqazadigan, ta’sir qiluvchi"
       },
       {
        "tr": "nakış",
@@ -6599,7 +6599,7 @@
       },
       {
        "tr": "kaçınmak",
-       "uz": "qochish"
+       "uz": "qochmoq"
       },
       {
        "tr": "ambalaj",
@@ -6607,11 +6607,11 @@
       },
       {
        "tr": "etkin",
-       "uz": "samarali, tasir qiladigan"
+       "uz": "samarali, ta’sir qiladigan"
       },
       {
        "tr": "organizasyon",
-       "uz": "tashkilot, tashkil"
+       "uz": "tashkilot, tashkil qilingan"
       },
       {
        "tr": "yaradılış",
@@ -6619,7 +6619,7 @@
       },
       {
        "tr": "kanıtlamak",
-       "uz": "isbatlash, …ga dalil"
+       "uz": "isbatlash, …ga dalil keltirmoq"
       },
       {
        "tr": "amiral",
@@ -6655,7 +6655,7 @@
       },
       {
        "tr": "yenik",
-       "uz": "mağlub"
+       "uz": "mag‘lub"
       },
       {
        "tr": "kırılmak",
@@ -6683,7 +6683,7 @@
       },
       {
        "tr": "aşağılama",
-       "uz": "pastga urmoq"
+       "uz": "pastga urmoq, obro‘sizlantirmoq"
       },
       {
        "tr": "fiziksel",
@@ -6691,19 +6691,15 @@
       },
       {
        "tr": "örgüt",
-       "uz": "tashkilot (ğayri tashkilot."
-      },
-      {
-       "tr": "Terör örgütü",
-       "uz": "terorizm tashkiloti)"
+       "uz": "tashkilot"
       },
       {
        "tr": "yetenek",
-       "uz": "iste’dot"
+       "uz": "iste’dod"
       },
       {
        "tr": "kurtarmak",
-       "uz": "qutqarmoq, saqlab"
+       "uz": "qutqarmoq, saqlab qolmoq"
       },
       {
        "tr": "aşırı",
@@ -6735,15 +6731,15 @@
       },
       {
        "tr": "özenli",
-       "uz": "ğamxör"
+       "uz": "ğamxo‘r"
       },
       {
        "tr": "zafer",
-       "uz": "ğalaba"
+       "uz": "g‘alaba"
       },
       {
        "tr": "paylaşmak",
-       "uz": "baham körmoq"
+       "uz": "baham ko‘rmoq"
       },
       {
        "tr": "azim",
@@ -6755,7 +6751,7 @@
       },
       {
        "tr": "özgü",
-       "uz": "öziga xoslik"
+       "uz": "o‘ziga xoslik"
       },
       {
        "tr": "zahmetli",
@@ -6763,7 +6759,7 @@
       },
       {
        "tr": "rica etmek",
-       "uz": "arzimaydi, iltimos qilish"
+       "uz": "arzimaydi, iltimos qilmoq"
       },
       {
        "tr": "baskı",
@@ -6783,7 +6779,7 @@
       },
       {
        "tr": "başarı",
-       "uz": "yutuq, muvafaqqiyat"
+       "uz": "yutuq, muvaffaqiyat"
       },
       {
        "tr": "girişimci",
@@ -6791,11 +6787,11 @@
       },
       {
        "tr": "parlak",
-       "uz": "yaltiroqlik"
+       "uz": "yaltiroq"
       },
       {
        "tr": "sağlamak",
-       "uz": "tanminlash"
+       "uz": "ta’minlamoq"
       },
       {
        "tr": "başlık",
@@ -6807,7 +6803,7 @@
       },
       {
        "tr": "performans",
-       "uz": "layoqat, ğayrat"
+       "uz": "layoqat, g‘ayrat"
       },
       {
        "tr": "beklenti",
@@ -6815,7 +6811,7 @@
       },
       {
        "tr": "görünüm",
-       "uz": "körinish"
+       "uz": "ko‘rinish"
       },
       {
        "tr": "planlama",
@@ -6823,7 +6819,7 @@
       },
       {
        "tr": "akıldan geçirmek",
-       "uz": "hayoldan"
+       "uz": "xayoldan o‘tkazmoq"
       },
       {
        "tr": "saymak",
@@ -6831,19 +6827,19 @@
       },
       {
        "tr": "benzerlik",
-       "uz": "öxshashlik"
+       "uz": "o‘xshashlik"
       },
       {
        "tr": "görünüş",
-       "uz": "görinish"
+       "uz": "ko‘rinish"
       },
       {
        "tr": "püf noktası",
-       "uz": "fokus (ishni közi)"
+       "uz": "fokus (ishning ko‘zi)"
       },
       {
        "tr": "aklına getirmek",
-       "uz": "hayoliga keltirish"
+       "uz": "xayoliga keltirmoq"
       },
       {
        "tr": "sıyrılmak",
@@ -6883,7 +6879,7 @@
       },
       {
        "tr": "rastlantı",
-       "uz": "tasodifan qarshilashish"
+       "uz": "tasodifan uchrashish"
       },
       {
        "tr": "anımsamak",
@@ -6907,15 +6903,15 @@
       },
       {
        "tr": "artmak",
-       "uz": "köpaymoq"
+       "uz": "ko‘paymoq"
       },
       {
        "tr": "tamamlamak",
-       "uz": "tamomlamoq"
+       "uz": "tamomlamoq, bitirmoq"
       },
       {
        "tr": "çalışan",
-       "uz": "ishlaygigan ishchi, ishchi"
+       "uz": "ishlaydigan xodim, ishchi"
       },
       {
        "tr": "hedef",
@@ -6939,7 +6935,7 @@
       },
       {
        "tr": "hizmet",
-       "uz": "hizmat"
+       "uz": "xizmat"
       },
       {
        "tr": "satış",
@@ -6951,11 +6947,11 @@
       },
       {
        "tr": "tüketmek",
-       "uz": "istemoq qilmoq"
+       "uz": "iste’mol qilmoq"
       },
       {
        "tr": "davranış",
-       "uz": "munosabatda bölish"
+       "uz": "munosabatda bo‘lish"
       },
       {
        "tr": "huy",
@@ -6963,7 +6959,7 @@
       },
       {
        "tr": "saygın",
-       "uz": "hurmatli, baobröli"
+       "uz": "hurmatli, obro‘li"
       },
       {
        "tr": "belirlemek",
@@ -6971,7 +6967,7 @@
       },
       {
        "tr": "ulaşmak",
-       "uz": "boğlanmoq, yetishmoq"
+       "uz": "bog‘lanmoq, yetishmoq"
       },
       {
        "tr": "değişiklik",
@@ -6979,7 +6975,7 @@
       },
       {
        "tr": "ikramiye",
-       "uz": "bonus, ikrom qilinadigan"
+       "uz": "bonus, ikrom qilinadigan narsa"
       },
       {
        "tr": "seçim",
@@ -6999,11 +6995,11 @@
       },
       {
        "tr": "sorumlu",
-       "uz": "mas’ulyatli"
+       "uz": "mas’uliyatli"
       },
       {
        "tr": "cesaret etmek",
-       "uz": "jasorat qilmoq"
+       "uz": "jasorat qilmoq, botinmoq"
       },
       {
        "tr": "uzaklaşmak",
@@ -7011,7 +7007,7 @@
       },
       {
        "tr": "departman",
-       "uz": "bölim"
+       "uz": "bo‘lim"
       },
       {
        "tr": "itibar",
@@ -7019,11 +7015,11 @@
       },
       {
        "tr": "sürekli",
-       "uz": "muntazam"
+       "uz": "muntazam, tinimsiz"
       },
       {
        "tr": "değerlendirmek",
-       "uz": "qadrlantirmoq"
+       "uz": "qadrlantirmoq, qiymatli qilmoq"
       },
       {
        "tr": "uzamak",
@@ -7036,10 +7032,6 @@
       {
        "tr": "izin",
        "uz": "ruxsat"
-      },
-      {
-       "tr": "sürekli",
-       "uz": "tinimsiz"
       },
       {
        "tr": "yaratmak",
@@ -7087,7 +7079,7 @@
       },
       {
        "tr": "doğrultu",
-       "uz": "yönalish"
+       "uz": "yo‘nalish"
       },
       {
        "tr": "kıdemli",
@@ -7099,19 +7091,19 @@
       },
       {
        "tr": "dönüşmek",
-       "uz": "aylanish"
+       "uz": "aylanmoq"
       },
       {
        "tr": "yol açmak",
-       "uz": "yül ochmoq"
+       "uz": "yo‘l ochmoq"
       },
       {
        "tr": "dolgun",
-       "uz": "töla, töliq"
+       "uz": "to‘la, to‘liq"
       },
       {
        "tr": "kişilik",
-       "uz": "shaxiyat"
+       "uz": "shaxsiyat"
       },
       {
        "tr": "tanım",
@@ -7127,15 +7119,15 @@
       },
       {
        "tr": "dönüm noktası",
-       "uz": "özgarish nuqtasi"
+       "uz": "o‘zgarish nuqtasi"
       },
       {
        "tr": "konteynır",
-       "uz": "kanteynir"
+       "uz": "konteyner"
       },
       {
        "tr": "toptancı",
-       "uz": "ulgurcu savdogar"
+       "uz": "ulgurji savdogar"
       },
       {
        "tr": "geliştirmek",
@@ -7143,11 +7135,11 @@
       },
       {
        "tr": "gerektirmek",
-       "uz": "kerakli bölish, talab"
+       "uz": "kerakli bo‘lmoq, talab qilmoq"
       },
       {
        "tr": "yönlendirmek",
-       "uz": "yönaltirmoq"
+       "uz": "yo‘naltirmoq"
       },
       {
        "tr": "duruş",
@@ -7155,7 +7147,7 @@
       },
       {
        "tr": "korkunç",
-       "uz": "qörquv, qörqinch"
+       "uz": "qo‘rquvli, qo‘rqinchli"
       },
       {
        "tr": "tarz",
@@ -7175,11 +7167,11 @@
       },
       {
        "tr": "görevlendirmek",
-       "uz": "malum vazifa bilan"
+       "uz": "ma’lum vazifa bilan tayinlamoq"
       },
       {
        "tr": "yüceltmek",
-       "uz": "uluğlash"
+       "uz": "ulug‘lash"
       },
       {
        "tr": "editör",
@@ -7191,11 +7183,11 @@
       },
       {
        "tr": "gütmek",
-       "uz": "(hayvonlarni oldiga bitta"
+       "uz": "boshqarmoq, taqib qilib bormoq"
       },
       {
        "tr": "yükseltmek",
-       "uz": "yuksaltish, oshirish"
+       "uz": "yuksaltirmoq, oshirmoq"
       },
       {
        "tr": "maaş",
@@ -7227,7 +7219,7 @@
       },
       {
        "tr": "mandıracılık",
-       "uz": "mol fermachiligi bilan"
+       "uz": "mol fermachiligi"
       },
       {
        "tr": "usul",
@@ -7243,7 +7235,7 @@
       },
       {
        "tr": "engel",
-       "uz": "tösiq"
+       "uz": "to‘siq"
       },
       {
        "tr": "memnuniyetsiz",
@@ -7251,7 +7243,7 @@
       },
       {
        "tr": "ücra",
-       "uz": "közga tashlanmaydigan, juda"
+       "uz": "juda chekka, uzoqda bo‘lgan"
       },
       {
        "tr": "imza atmak",
@@ -7267,11 +7259,11 @@
       },
       {
        "tr": "ümit",
-       "uz": "umit"
+       "uz": "umid"
       },
       {
        "tr": "incelemek",
-       "uz": "tekshirmoq, sinchiklab"
+       "uz": "tekshirmoq, sinchiklab qaramoq"
       }
      ]
     },
@@ -7288,27 +7280,27 @@
       },
       {
        "tr": "Nalın",
-       "uz": "taqa (eski vaqtda hamomda"
+       "uz": "taqa (eski hammomda kiyilgan yog‘och oyoq kiyim)"
       },
       {
        "tr": "tavsiye",
-       "uz": "tavsiye"
+       "uz": "tavsiya"
       },
       {
        "tr": "kavuşmak",
-       "uz": "birlashmoq, bir biriga"
+       "uz": "birlashmoq, qovushmoq"
       },
       {
        "tr": "ahşap",
-       "uz": "yoğoch, taxta"
+       "uz": "yog‘och, taxta"
       },
       {
        "tr": "genetik",
-       "uz": "nasliy (nasldan naslga"
+       "uz": "nasliy (nasldan naslga o‘tuvchi)"
       },
       {
        "tr": "nazar",
-       "uz": "nazar, köz (nazar deydi-köz"
+       "uz": "nazar, ko‘z (nazar değdi-ko‘z tegdi)"
       },
       {
        "tr": "tedavi",
@@ -7316,7 +7308,7 @@
       },
       {
        "tr": "keşfetmek",
-       "uz": "Kashf etmoq."
+       "uz": "kashf etmoq"
       },
       {
        "tr": "akılcı",
@@ -7340,11 +7332,11 @@
       },
       {
        "tr": "akik",
-       "uz": "haqiq (aqiq toshi)"
+       "uz": "aqiq toshi"
       },
       {
        "tr": "gergin",
-       "uz": "asabiy, asabi tarang holat"
+       "uz": "asabiy, tarang holat"
       },
       {
        "tr": "obezite",
@@ -7360,7 +7352,7 @@
       },
       {
        "tr": "akuamarin",
-       "uz": "akuamarin tooshi"
+       "uz": "akvamarin toshi"
       },
       {
        "tr": "görüş",
@@ -7368,7 +7360,7 @@
       },
       {
        "tr": "obur",
-       "uz": "ochköz"
+       "uz": "ochko‘z"
       },
       {
        "tr": "tıp",
@@ -7376,7 +7368,7 @@
       },
       {
        "tr": "not etmek",
-       "uz": "qayd olmoq, zametka"
+       "uz": "qayd etmoq, eslab qolmoq"
       },
       {
        "tr": "ametist",
@@ -7384,11 +7376,11 @@
       },
       {
        "tr": "hamilelik",
-       "uz": "homilalil"
+       "uz": "homiladorlik"
       },
       {
        "tr": "odun",
-       "uz": "ötin"
+       "uz": "o‘tin"
       },
       {
        "tr": "tiroit bezleri",
@@ -7396,11 +7388,11 @@
       },
       {
        "tr": "odaklanmak",
-       "uz": "diqqat qaratmoq"
+       "uz": "diqqatni bir nuqtaga jamlamoq"
       },
       {
        "tr": "antrenman",
-       "uz": "trenirovka"
+       "uz": "trenirovka, mashg‘ulot"
       },
       {
        "tr": "hamur",
@@ -7424,7 +7416,7 @@
       },
       {
        "tr": "hatmi",
-       "uz": "zefir güli"
+       "uz": "zefir guli"
       },
       {
        "tr": "oran",
@@ -7432,7 +7424,7 @@
       },
       {
        "tr": "tutanak",
-       "uz": "miqdor , tutib ketishi (bu"
+       "uz": "miqdor, tutib ketishi"
       },
       {
        "tr": "aytaşı",
@@ -7444,7 +7436,7 @@
       },
       {
        "tr": "ortalama",
-       "uz": "örtachasi (benim puan"
+       "uz": "o‘rtacha (benim puan ortalamam 4 üzerinden 3.93)"
       },
       {
        "tr": "tutsak",
@@ -7452,7 +7444,7 @@
       },
       {
        "tr": "pıhtılaşmak",
-       "uz": "quyuqlashmoq"
+       "uz": "quyuqlashmoq (qonning tiqilib qolishi)"
       },
       {
        "tr": "baca",
@@ -7460,11 +7452,11 @@
       },
       {
        "tr": "hücre",
-       "uz": "hujra"
+       "uz": "hujayra"
       },
       {
        "tr": "oyun",
-       "uz": "öyin"
+       "uz": "o‘yin"
       },
       {
        "tr": "tüccar",
@@ -7480,15 +7472,507 @@
       },
       {
        "tr": "ıssız",
-       "uz": "egasiz (usmonli davrida)"
+       "uz": "egasiz (Usmonli davrida)"
       },
       {
-       "tr": "dom",
-       "uz": "daraksiz ketmoq."
+       "tr": "öğün",
+       "uz": "marta, ovqat vaqti"
       },
       {
-       "tr": "va yo'l",
-       "uz": "yo'riq ko'rsatuvchi shaxs."
+       "tr": "uğraş",
+       "uz": "mashg‘ulot, ish, kasb"
+      },
+      {
+       "tr": "saklanmak",
+       "uz": "yashirinmoq, berkinmoq"
+      },
+      {
+       "tr": "bahane",
+       "uz": "bahona, vaj"
+      },
+      {
+       "tr": "ilerleme",
+       "uz": "o‘sish, rivojlanish, taraqqiyot"
+      },
+      {
+       "tr": "öneri",
+       "uz": "taklif"
+      },
+      {
+       "tr": "uğur",
+       "uz": "baxt, omad, xosiyat"
+      },
+      {
+       "tr": "şifayı kapmak",
+       "uz": "kasal bo‘lmoq"
+      },
+      {
+       "tr": "başkan",
+       "uz": "boshliq, rais, prezident"
+      },
+      {
+       "tr": "ilginç",
+       "uz": "qiziq, g‘alati, ajablanarli"
+      },
+      {
+       "tr": "özgün",
+       "uz": "o‘ziga xos, asl nusxa"
+      },
+      {
+       "tr": "uzman",
+       "uz": "mutaxassis"
+      },
+      {
+       "tr": "tazelemek",
+       "uz": "tozalamoq, yangilamoq"
+      },
+      {
+       "tr": "bereket",
+       "uz": "baraka, mo‘lchilik"
+      },
+      {
+       "tr": "iyimserlik",
+       "uz": "optimistik, nekbinlik"
+      },
+      {
+       "tr": "özgüven",
+       "uz": "o‘ziga ishonch"
+      },
+      {
+       "tr": "virüs",
+       "uz": "virus"
+      },
+      {
+       "tr": "uyarlamak",
+       "uz": "moslamoq, muvofiqlashtirmoq"
+      },
+      {
+       "tr": "berrak",
+       "uz": "tiniq, sof, toza"
+      },
+      {
+       "tr": "kalite",
+       "uz": "sifat, nav"
+      },
+      {
+       "tr": "peştamal",
+       "uz": "lungi, peshband, peshgir"
+      },
+      {
+       "tr": "vücut",
+       "uz": "vujud, a’zoyi badan, mavjudlik"
+      },
+      {
+       "tr": "yaramak",
+       "uz": "yaramoq, yaroqli bo‘lmoq"
+      },
+      {
+       "tr": "biçim",
+       "uz": "bichim, shakl, qiyofa"
+      },
+      {
+       "tr": "kaplıca",
+       "uz": "qaynarbuloq, sihatgoh"
+      },
+      {
+       "tr": "pıhtı",
+       "uz": "quyqa, quyqindi"
+      },
+      {
+       "tr": "yaratıcılık",
+       "uz": "ijodkorlik"
+      },
+      {
+       "tr": "yedeklemek",
+       "uz": "zaxiralamoq"
+      },
+      {
+       "tr": "bileşim",
+       "uz": "birikma, tarkib"
+      },
+      {
+       "tr": "karaciğer",
+       "uz": "jigar"
+      },
+      {
+       "tr": "pişmanlık",
+       "uz": "pushaymonlik"
+      },
+      {
+       "tr": "yaşam",
+       "uz": "yashash, hayot, umr"
+      },
+      {
+       "tr": "yitirmek",
+       "uz": "yo‘qotmoq, ajralmoq"
+      },
+      {
+       "tr": "biyokimya",
+       "uz": "biokimyo"
+      },
+      {
+       "tr": "karanfil",
+       "uz": "chinnigul, qalampirmunchoq"
+      },
+      {
+       "tr": "prensip",
+       "uz": "tamoyil, nuqtayi nazar"
+      },
+      {
+       "tr": "yaşantı",
+       "uz": "hayot tarzi"
+      },
+      {
+       "tr": "yitmek",
+       "uz": "yitmoq, yo‘qolmoq"
+      },
+      {
+       "tr": "boyut",
+       "uz": "o‘lcham, ko‘lam"
+      },
+      {
+       "tr": "karbonhidrat",
+       "uz": "uglevodlar"
+      },
+      {
+       "tr": "protein",
+       "uz": "oqsil"
+      },
+      {
+       "tr": "yaygın",
+       "uz": "ommalashgan, tarqalgan"
+      },
+      {
+       "tr": "yüreklendirmek",
+       "uz": "jasorat bermoq"
+      },
+      {
+       "tr": "böbrek",
+       "uz": "buyrak"
+      },
+      {
+       "tr": "kas",
+       "uz": "mushak"
+      },
+      {
+       "tr": "radyasyon",
+       "uz": "nurlanish, radiatsiya"
+      },
+      {
+       "tr": "yayın evi",
+       "uz": "nashriyot"
+      },
+      {
+       "tr": "cesaret",
+       "uz": "jasorat, mardlik"
+      },
+      {
+       "tr": "keçe",
+       "uz": "kigiz, namat"
+      },
+      {
+       "tr": "rakam",
+       "uz": "raqam, son, miqdor"
+      },
+      {
+       "tr": "yeşim",
+       "uz": "yashma (rangdor tosh)"
+      },
+      {
+       "tr": "çadır",
+       "uz": "chodir, o‘tov"
+      },
+      {
+       "tr": "keyif",
+       "uz": "kayf, rohat, huzur"
+      },
+      {
+       "tr": "rapor",
+       "uz": "axborot, hisobot, ma’ruza"
+      },
+      {
+       "tr": "zencefil",
+       "uz": "zanjabil"
+      },
+      {
+       "tr": "çukur",
+       "uz": "chuqur"
+      },
+      {
+       "tr": "kısım",
+       "uz": "qism, bo‘lak"
+      },
+      {
+       "tr": "reçete",
+       "uz": "shifokorning dori ko‘rsatmasi"
+      },
+      {
+       "tr": "çuvaldız",
+       "uz": "juvoldiz"
+      },
+      {
+       "tr": "kısırlık",
+       "uz": "qisirlik"
+      },
+      {
+       "tr": "rehber",
+       "uz": "rahbar, yo‘l boshlovchi"
+      },
+      {
+       "tr": "çürük",
+       "uz": "chirik, chirigan"
+      },
+      {
+       "tr": "kibir",
+       "uz": "kibru havo, takabburlik"
+      },
+      {
+       "tr": "rekor",
+       "uz": "misli ko‘rilmagan natija"
+      },
+      {
+       "tr": "artırmak",
+       "uz": "orttirmoq"
+      },
+      {
+       "tr": "dal",
+       "uz": "shox, butoq, soha, tarmoq"
+      },
+      {
+       "tr": "kolesterol",
+       "uz": "xolesterin"
+      },
+      {
+       "tr": "röportaj",
+       "uz": "reportaj, intervyu"
+      },
+      {
+       "tr": "dalak",
+       "uz": "taloq"
+      },
+      {
+       "tr": "komite",
+       "uz": "qo‘mita"
+      },
+      {
+       "tr": "sayesinde",
+       "uz": "sharofati bilan, tufayli"
+      },
+      {
+       "tr": "benimsemek",
+       "uz": "qabul qilmoq, o‘zlashtirmoq"
+      },
+      {
+       "tr": "damar",
+       "uz": "tomir"
+      },
+      {
+       "tr": "konferans",
+       "uz": "ma’ruza, konferensiya"
+      },
+      {
+       "tr": "sezgi",
+       "uz": "sezgi, ichki his"
+      },
+      {
+       "tr": "berraklaştırmak",
+       "uz": "tiniqlashtirmoq"
+      },
+      {
+       "tr": "davetli",
+       "uz": "da’vat qilingan"
+      },
+      {
+       "tr": "konsantrasyon",
+       "uz": "kontsentratsiya, diqqatni jamlash"
+      },
+      {
+       "tr": "sıkıntı",
+       "uz": "azob, ranj, mashaqqat"
+      },
+      {
+       "tr": "beslenmek",
+       "uz": "oziqlanmoq"
+      },
+      {
+       "tr": "denizci",
+       "uz": "dengizchi"
+      },
+      {
+       "tr": "kraliyet",
+       "uz": "qirollik"
+      },
+      {
+       "tr": "sıra",
+       "uz": "navbat, parta, tartib, saf"
+      },
+      {
+       "tr": "dinç",
+       "uz": "sog‘lom, baquvvat"
+      },
+      {
+       "tr": "kramp",
+       "uz": "tomir tortishishi"
+      },
+      {
+       "tr": "çırpmak",
+       "uz": "silkitmoq, aralashtirmoq"
+      },
+      {
+       "tr": "güzellik salonu",
+       "uz": "go‘zallik markazi"
+      },
+      {
+       "tr": "sıvı",
+       "uz": "suyuq, suyuqlik"
+      },
+      {
+       "tr": "diyetisyen",
+       "uz": "parhez bo‘yicha mutaxassis"
+      },
+      {
+       "tr": "kristal",
+       "uz": "billur"
+      },
+      {
+       "tr": "soba",
+       "uz": "pechka"
+      },
+      {
+       "tr": "etki etmek",
+       "uz": "ta’sir etmoq"
+      },
+      {
+       "tr": "kabuklu yemiş",
+       "uz": "yong‘oq, yerfıstığı"
+      },
+      {
+       "tr": "doçent",
+       "uz": "dotsent"
+      },
+      {
+       "tr": "kulübe",
+       "uz": "kulba, uycha"
+      },
+      {
+       "tr": "süreç",
+       "uz": "jarayon"
+      },
+      {
+       "tr": "gerçekleşmek",
+       "uz": "amalga oshmoq"
+      },
+      {
+       "tr": "kafa karışıklığı",
+       "uz": "adashgan holat"
+      },
+      {
+       "tr": "doğurganlık",
+       "uz": "tug‘aloqlik, unumdorlik"
+      },
+      {
+       "tr": "kuşkusuz",
+       "uz": "shubhasiz, albatta"
+      },
+      {
+       "tr": "sürme",
+       "uz": "surma (pardoz bo‘yog‘i)"
+      },
+      {
+       "tr": "görev almak",
+       "uz": "vazifa olmoq"
+      },
+      {
+       "tr": "katkı maddesi",
+       "uz": "qo‘shimcha modda"
+      },
+      {
+       "tr": "dönem",
+       "uz": "davr"
+      },
+      {
+       "tr": "kuvars",
+       "uz": "chaqmoqtosh"
+      },
+      {
+       "tr": "şaşırtıcı",
+       "uz": "kutilmagan, hayratlanarli"
+      },
+      {
+       "tr": "hedeflemek",
+       "uz": "maqsad qilmoq"
+      },
+      {
+       "tr": "keyfine varmak",
+       "uz": "bahramand bo‘lmoq"
+      },
+      {
+       "tr": "düğün",
+       "uz": "to‘y"
+      },
+      {
+       "tr": "lif",
+       "uz": "dastmol, uzun tola"
+      },
+      {
+       "tr": "şefkat",
+       "uz": "shafqat, rahimdillik"
+      },
+      {
+       "tr": "ikna etmek",
+       "uz": "ishontirmoq"
+      },
+      {
+       "tr": "keyfini çıkarmak",
+       "uz": "lazzatlanmoq"
+      },
+      {
+       "tr": "düşkün",
+       "uz": "mehr qo‘ygan, kambag‘allashgan"
+      },
+      {
+       "tr": "lohusa",
+       "uz": "yangi tug‘gan ayol"
+      },
+      {
+       "tr": "şifa",
+       "uz": "shifo, tuzalish"
+      },
+      {
+       "tr": "istifa etmek",
+       "uz": "iste’foga chiqmoq"
+      },
+      {
+       "tr": "masaya yatırmak",
+       "uz": "mavzuni tekshirmoq"
+      },
+      {
+       "tr": "düzensizlik",
+       "uz": "tartibsizlik"
+      },
+      {
+       "tr": "mantık",
+       "uz": "mantiq"
+      },
+      {
+       "tr": "şikayet",
+       "uz": "shikoyat, arz"
+      },
+      {
+       "tr": "izne çıkmak",
+       "uz": "ish joyidan ma’lum vaqtga ketmoq"
+      },
+      {
+       "tr": "yaşam koçu",
+       "uz": "hayot sifatini yaxshilash bo‘yicha maslahatchi"
+      },
+      {
+       "tr": "empati",
+       "uz": "hamdardlik"
+      },
+      {
+       "tr": "mecburiyet",
+       "uz": "majburiyat"
       }
      ]
     },
@@ -7496,8 +7980,280 @@
      "name": "4-unit",
      "words": [
       {
-       "tr": "kuch",
-       "uz": "qudrat darajasi."
+       "tr": "Algı",
+       "uz": "idrok, zehn, fahm"
+      },
+      {
+       "tr": "Anadili",
+       "uz": "ona tili"
+      },
+      {
+       "tr": "Analiz",
+       "uz": "tahlil"
+      },
+      {
+       "tr": "Ayakta",
+       "uz": "oyoqda, oyoq ustida, tik turgan holda"
+      },
+      {
+       "tr": "Bağlılık",
+       "uz": "bog‘liqlik, sadoqat"
+      },
+      {
+       "tr": "Belirgin",
+       "uz": "ma’lum, aniq, ravshan"
+      },
+      {
+       "tr": "Çağ",
+       "uz": "chog‘, vaqt, davr"
+      },
+      {
+       "tr": "Çizelge",
+       "uz": "grafik, jadval"
+      },
+      {
+       "tr": "Dağarcık",
+       "uz": "xalta, sumka"
+      },
+      {
+       "tr": "Dağcılık",
+       "uz": "alpinizm, tog‘chilik"
+      },
+      {
+       "tr": "Denge",
+       "uz": "muvozanat"
+      },
+      {
+       "tr": "Dolayısıyla",
+       "uz": "bilvosita, sababi bilan"
+      },
+      {
+       "tr": "Dönemeç",
+       "uz": "burilish, muyulish"
+      },
+      {
+       "tr": "Gerçekçi",
+       "uz": "haqiqatchi, realist"
+      },
+      {
+       "tr": "Hâkim",
+       "uz": "hokim, prokuror, boshqaruvchi"
+      },
+      {
+       "tr": "Harita",
+       "uz": "xarita"
+      },
+      {
+       "tr": "İşe yarar",
+       "uz": "ishbop"
+      },
+      {
+       "tr": "İşlem",
+       "uz": "jarayon, muomala, harakat"
+      },
+      {
+       "tr": "İşlev",
+       "uz": "ish, vazifa, xizmat"
+      },
+      {
+       "tr": "Jest",
+       "uz": "imo, ishora"
+      },
+      {
+       "tr": "Karar",
+       "uz": "qaror"
+      },
+      {
+       "tr": "Kazanç",
+       "uz": "foyda, daromad"
+      },
+      {
+       "tr": "Koordinasyon",
+       "uz": "koordinatsiya, muvofiqlashtirish"
+      },
+      {
+       "tr": "Mekanizma",
+       "uz": "mexanizm"
+      },
+      {
+       "tr": "Mesafe",
+       "uz": "masofa"
+      },
+      {
+       "tr": "Mimik",
+       "uz": "mimika, imo-ishora"
+      },
+      {
+       "tr": "Monte",
+       "uz": "o‘rnatish"
+      },
+      {
+       "tr": "Mümkün",
+       "uz": "mumkin"
+      },
+      {
+       "tr": "Ölçüm",
+       "uz": "o‘lchash, o‘lcham"
+      },
+      {
+       "tr": "Ölçüt",
+       "uz": "mezon, me’yor"
+      },
+      {
+       "tr": "Platform",
+       "uz": "platforma, yuksak tekislik"
+      },
+      {
+       "tr": "Potansiyel",
+       "uz": "salohiyat, imkoniyat"
+      },
+      {
+       "tr": "Siyaset",
+       "uz": "siyosat"
+      },
+      {
+       "tr": "Somut",
+       "uz": "aniq"
+      },
+      {
+       "tr": "Soyut",
+       "uz": "mavhum, mujmal, noaniq"
+      },
+      {
+       "tr": "Strateji",
+       "uz": "strategiya"
+      },
+      {
+       "tr": "Süngerli",
+       "uz": "mo‘ychalkali, bulutli"
+      },
+      {
+       "tr": "Tablo",
+       "uz": "rasm, surat, manzara"
+      },
+      {
+       "tr": "Tekerleme",
+       "uz": "qofiyali gap bilan bo‘lgan she’r"
+      },
+      {
+       "tr": "Telaffuz",
+       "uz": "talaffuz"
+      },
+      {
+       "tr": "Ustalık",
+       "uz": "ustalik, mahorat"
+      },
+      {
+       "tr": "Uyumlu",
+       "uz": "hamohang, uyg‘un, mos"
+      },
+      {
+       "tr": "Uzay",
+       "uz": "olam, koinot, fazo"
+      },
+      {
+       "tr": "Üretken",
+       "uz": "sermahsul, mahsuldor"
+      },
+      {
+       "tr": "Varlık",
+       "uz": "borliq, mavjudlik, boylik"
+      },
+      {
+       "tr": "Veri",
+       "uz": "ma’lumot, asos"
+      },
+      {
+       "tr": "Verimli",
+       "uz": "unumdor, mahsuldor, samarali"
+      },
+      {
+       "tr": "Yaklaşım",
+       "uz": "yondashuv"
+      },
+      {
+       "tr": "Yokuş",
+       "uz": "qiyalik, nishab"
+      },
+      {
+       "tr": "Yorucu",
+       "uz": "charchatadigan"
+      },
+      {
+       "tr": "Zekâ",
+       "uz": "aql, farosat, zakovat"
+      },
+      {
+       "tr": "Zihin",
+       "uz": "zehn, idrok, fahm"
+      },
+      {
+       "tr": "algılamak",
+       "uz": "idrok qilmoq"
+      },
+      {
+       "tr": "ayrılmak",
+       "uz": "ajralmoq"
+      },
+      {
+       "tr": "kaynaklanmak",
+       "uz": "sabab bo‘lmoq"
+      },
+      {
+       "tr": "kımıldamak",
+       "uz": "qimirlamoq"
+      },
+      {
+       "tr": "köreltmek",
+       "uz": "qobiliyatini yo‘qotmoq"
+      },
+      {
+       "tr": "mâl olmak",
+       "uz": "xarajat qilmoq"
+      },
+      {
+       "tr": "mantık yürütmek",
+       "uz": "fikrlamoq"
+      },
+      {
+       "tr": "meydana gelmek",
+       "uz": "yuzaga kelmoq"
+      },
+      {
+       "tr": "saptamak",
+       "uz": "belgilamoq, aniqlamoq"
+      },
+      {
+       "tr": "sönmek",
+       "uz": "o‘chmoq, so‘nmoq"
+      },
+      {
+       "tr": "tespit etmek",
+       "uz": "aniqlamoq"
+      },
+      {
+       "tr": "yer almak",
+       "uz": "qatnashmoq, ishtirok etmoq"
+      },
+      {
+       "tr": "yorumlamak",
+       "uz": "tushuntirmoq, izohlamoq"
+      },
+      {
+       "tr": "alameti farika",
+       "uz": "ajratuvchi xususiyat"
+      },
+      {
+       "tr": "bakış açısı",
+       "uz": "nuqtayi nazar"
+      },
+      {
+       "tr": "beden dili",
+       "uz": "tana tili"
+      },
+      {
+       "tr": "ilgi alanı",
+       "uz": "qiziqish sohasi"
       }
      ]
     },
@@ -7506,11 +8262,11 @@
      "words": [
       {
        "tr": "Anonim",
-       "uz": "anonim(nomalum)"
+       "uz": "anonim (noma’lum)"
       },
       {
        "tr": "Çekirge",
-       "uz": "chıgırtka"
+       "uz": "chigirtka"
       },
       {
        "tr": "Olgunlaşmak",
@@ -7518,15 +8274,15 @@
       },
       {
        "tr": "Detoks",
-       "uz": "detoks(parhez)"
+       "uz": "detoks (parhez)"
       },
       {
        "tr": "Öfkelenmek",
-       "uz": "ğazablanmoq"
+       "uz": "g‘azablanmoq"
       },
       {
        "tr": "İnanç",
-       "uz": "ishonch, etiqod"
+       "uz": "ishonch, e’tiqod"
       },
       {
        "tr": "Batıl inanç",
@@ -7538,7 +8294,7 @@
       },
       {
        "tr": "Can atmak",
-       "uz": "ıntılmoq"
+       "uz": "intilmoq"
       },
       {
        "tr": "Kutsal",
@@ -7546,31 +8302,27 @@
       },
       {
        "tr": "Gözdek çıkarmak",
-       "uz": "bıror narsadan"
+       "uz": "biror narsadan voz kechmoq"
       },
       {
        "tr": "Martı",
-       "uz": "baliqchi"
+       "uz": "baliqchi, chayqa"
       },
       {
        "tr": "İç hesaplaşma",
-       "uz": "bıznes körgazması"
-      },
-      {
-       "tr": "Martı",
-       "uz": "chayqa"
+       "uz": "biznes ko‘rgazmasi"
       },
       {
        "tr": "İçini çekmek",
-       "uz": "xörsinmoq"
+       "uz": "xo‘rsinmoq"
       },
       {
        "tr": "Meteliksiz",
-       "uz": "buzıldı"
+       "uz": "pulsiz, buzildi"
       },
       {
        "tr": "Konsantre olmak",
-       "uz": "dıqqatnı"
+       "uz": "diqqatni jamlamoq"
       },
       {
        "tr": "Piyango",
@@ -7578,7 +8330,7 @@
       },
       {
        "tr": "Slogan",
-       "uz": "shıorı"
+       "uz": "shior"
       },
       {
        "tr": "Şerit",
@@ -7590,11 +8342,11 @@
       },
       {
        "tr": "Vicdan meselesi",
-       "uz": "vıjdon masalası"
+       "uz": "vijdon masalasi"
       },
       {
        "tr": "Talihsiz",
-       "uz": "baxtsız"
+       "uz": "baxtsiz"
       },
       {
        "tr": "Tebessüm",
@@ -7602,11 +8354,11 @@
       },
       {
        "tr": "Tekne",
-       "uz": "qayıq"
+       "uz": "qayiq"
       },
       {
        "tr": "Teori",
-       "uz": "nazarıya"
+       "uz": "nazariya"
       },
       {
        "tr": "Tesadüf",
@@ -7614,20 +8366,11 @@
       },
       {
        "tr": "Toksin",
-       "uz": "toksın"
+       "uz": "toksin"
       },
       {
        "tr": "Tura",
-       "uz": "tanganıng rasmlı tarafı"
-      }
-     ]
-    },
-    {
-     "name": "6-unit",
-     "words": [
-      {
-       "tr": "izzatlamoq, izzat",
-       "uz": "ikrom ko'rsatmoq"
+       "uz": "tanganing rasmli tarafi"
       },
       {
        "tr": "Yonca",
@@ -7639,23 +8382,384 @@
       },
       {
        "tr": "Çıldırtmak",
-       "uz": "aqldan ozısh"
+       "uz": "aqldan ozdirmoq"
       },
       {
-       "tr": "Halsız kalmak",
+       "tr": "Halsiz kalmak",
        "uz": "charchamoq"
       },
       {
        "tr": "Hayal kurmak",
-       "uz": "orzu qılmoq"
+       "uz": "orzu qilmoq"
       },
       {
-       "tr": "soladigan, shov",
-       "uz": "-shuvli. 2. Hayratangiz"
+       "tr": "Olgunlaşmak",
+       "uz": "yetilmoq"
+      }
+     ]
+    },
+    {
+     "name": "6-unit",
+     "words": [
+      {
+       "tr": "Ağırlama",
+       "uz": "izzatlamoq, mehmonni siylamoq"
       },
       {
-       "tr": "narsalar, noz",
-       "uz": "ne'matlar. 3. Yaxshilik"
+       "tr": "Ahretlik",
+       "uz": "oxiratlik, qiyomatlik"
+      },
+      {
+       "tr": "Anayasa",
+       "uz": "konstitutsiya, asosiy qonun"
+      },
+      {
+       "tr": "Aşama",
+       "uz": "martaba, bosqich"
+      },
+      {
+       "tr": "Atılgan",
+       "uz": "dovyurak, o‘ktam, mardonavor"
+      },
+      {
+       "tr": "Bağımsız",
+       "uz": "mustaqil, erkin, ozod"
+      },
+      {
+       "tr": "Bazlama",
+       "uz": "obinon, tova nonı"
+      },
+      {
+       "tr": "Birim",
+       "uz": "birlik, o‘lchov birligi"
+      },
+      {
+       "tr": "Birleşim",
+       "uz": "birlashgan, birlashik"
+      },
+      {
+       "tr": "Bürokratik",
+       "uz": "qog‘ozbozlik, rasmiyatchilik"
+      },
+      {
+       "tr": "Cıvıl cıvıl",
+       "uz": "gavjum, jo‘shqin"
+      },
+      {
+       "tr": "Çarpıcı",
+       "uz": "kutilmaganda sodir bo‘ladigan, hayratga soladigan"
+      },
+      {
+       "tr": "Çıkar",
+       "uz": "manfaat, foyda"
+      },
+      {
+       "tr": "Ekonomik",
+       "uz": "iqtisodiy"
+      },
+      {
+       "tr": "Felaket",
+       "uz": "falokat, musibat, baxtsizlik"
+      },
+      {
+       "tr": "Gelenek",
+       "uz": "an’ana, urf-odat, rasm-rusum"
+      },
+      {
+       "tr": "Gölet",
+       "uz": "ko‘lmak"
+      },
+      {
+       "tr": "Görenek",
+       "uz": "urf-odat, rasm, taomil"
+      },
+      {
+       "tr": "Güçlü",
+       "uz": "kuchli, baquvvat, qudratli"
+      },
+      {
+       "tr": "Harem",
+       "uz": "haram, haramxona"
+      },
+      {
+       "tr": "Humma",
+       "uz": "isitma, bezgak"
+      },
+      {
+       "tr": "Huzur",
+       "uz": "xotirjamlik, rohat, halovat"
+      },
+      {
+       "tr": "İbadet",
+       "uz": "ibodat"
+      },
+      {
+       "tr": "İçtenlik",
+       "uz": "samimiyat"
+      },
+      {
+       "tr": "İfade",
+       "uz": "ifoda, tushuntirish, izoh"
+      },
+      {
+       "tr": "İlgi",
+       "uz": "aloqa, munosabat, qiziqish"
+      },
+      {
+       "tr": "İşteş",
+       "uz": "o‘zaro"
+      },
+      {
+       "tr": "Karşılıklı",
+       "uz": "o‘zaro, ikki tomonlama"
+      },
+      {
+       "tr": "Kayıtsız",
+       "uz": "e’tiborsiz, loqayd"
+      },
+      {
+       "tr": "Kin",
+       "uz": "kin, kek, adovat"
+      },
+      {
+       "tr": "Kişisel",
+       "uz": "shaxsiy"
+      },
+      {
+       "tr": "Komik",
+       "uz": "kulgili"
+      },
+      {
+       "tr": "Kurum",
+       "uz": "qurum, tashkilot, muassasa"
+      },
+      {
+       "tr": "Kül",
+       "uz": "kul"
+      },
+      {
+       "tr": "Madde",
+       "uz": "modda, band, bo‘lim, mohiyat"
+      },
+      {
+       "tr": "Mangal",
+       "uz": "manqal, kabob qo‘ra"
+      },
+      {
+       "tr": "Muhtaç",
+       "uz": "muhtoj"
+      },
+      {
+       "tr": "Müessese",
+       "uz": "muassasa, qo‘mita"
+      },
+      {
+       "tr": "Nadiren",
+       "uz": "siyrak, onda-sonda"
+      },
+      {
+       "tr": "Nefret",
+       "uz": "nafrat"
+      },
+      {
+       "tr": "Nimet",
+       "uz": "ne’mat, in’om, hadya, sovg‘a"
+      },
+      {
+       "tr": "Öğretim",
+       "uz": "malaka, ta’lim"
+      },
+      {
+       "tr": "Ölçülü",
+       "uz": "o‘lchovli, muvozanatli"
+      },
+      {
+       "tr": "Önlem",
+       "uz": "tadbir, chora"
+      },
+      {
+       "tr": "Özne",
+       "uz": "ega"
+      },
+      {
+       "tr": "Posa",
+       "uz": "qobiq, po‘stloq"
+      },
+      {
+       "tr": "Sakar",
+       "uz": "qashqa, epsiz, lavang"
+      },
+      {
+       "tr": "Sakin",
+       "uz": "sokin, tinch, qo‘zg‘almas"
+      },
+      {
+       "tr": "Samimiyet",
+       "uz": "samimiyat"
+      },
+      {
+       "tr": "Sanık",
+       "uz": "ayblanuvchi"
+      },
+      {
+       "tr": "Saygı",
+       "uz": "hurmat, izzat, ehtirom"
+      },
+      {
+       "tr": "Selamlık",
+       "uz": "salomxona"
+      },
+      {
+       "tr": "Seminer",
+       "uz": "anjuman"
+      },
+      {
+       "tr": "Sevecenlik",
+       "uz": "mushfiqlik, mehribonlik"
+      },
+      {
+       "tr": "Sırdaş",
+       "uz": "sirdosh"
+      },
+      {
+       "tr": "Sistem",
+       "uz": "tizim, tartib"
+      },
+      {
+       "tr": "Sohbet",
+       "uz": "suhbat"
+      },
+      {
+       "tr": "Soy",
+       "uz": "sulola, avlod, nasl, zot"
+      },
+      {
+       "tr": "Sülale",
+       "uz": "sulola"
+      },
+      {
+       "tr": "Tandır",
+       "uz": "tandir"
+      },
+      {
+       "tr": "Unsur",
+       "uz": "unsur, modda, tarkibiy qism"
+      },
+      {
+       "tr": "Üstünlük",
+       "uz": "ustunlik, afzallik"
+      },
+      {
+       "tr": "Vefa",
+       "uz": "vafo"
+      },
+      {
+       "tr": "Vize",
+       "uz": "viza"
+      },
+      {
+       "tr": "Yargıç",
+       "uz": "sudya"
+      },
+      {
+       "tr": "Yetkili",
+       "uz": "ma’sul, bitiruvchi, salohiyatli"
+      },
+      {
+       "tr": "Zahmet",
+       "uz": "zahmat, og‘ir mehnat, qiyinchilik"
+      },
+      {
+       "tr": "çekinmek",
+       "uz": "uyalmoq, tortinmoq"
+      },
+      {
+       "tr": "dinmek",
+       "uz": "tinmoq, to‘xtamoq"
+      },
+      {
+       "tr": "esirgemek",
+       "uz": "qo‘riqlamoq, saqlamoq, himoya qilmoq"
+      },
+      {
+       "tr": "geçmek",
+       "uz": "kechmoq, o‘tmoq"
+      },
+      {
+       "tr": "incitmek",
+       "uz": "og‘ritmoq, ranjitmoq"
+      },
+      {
+       "tr": "inkâr etmek",
+       "uz": "rad etmoq"
+      },
+      {
+       "tr": "katlanmak",
+       "uz": "chidamoq, bardosh bermoq"
+      },
+      {
+       "tr": "kaytarmak",
+       "uz": "ishdan qochmoq"
+      },
+      {
+       "tr": "kötüleşmek",
+       "uz": "yomonlashmoq"
+      },
+      {
+       "tr": "küsmek",
+       "uz": "arazlamoq, ranjimoq"
+      },
+      {
+       "tr": "rahatlamak",
+       "uz": "rohatlanmoq, xotirjamlashmoq"
+      },
+      {
+       "tr": "sarsılmak",
+       "uz": "silkinmoq, tebranmoq, larzaga tushmoq"
+      },
+      {
+       "tr": "sinirlenmek",
+       "uz": "asabiylashmoq"
+      },
+      {
+       "tr": "yogunlaşmak",
+       "uz": "quyuqlashmoq, jalb etmoq"
+      },
+      {
+       "tr": "adet yerini bulmak",
+       "uz": "o‘z o‘rnini topmoq"
+      },
+      {
+       "tr": "alçak gönüllü",
+       "uz": "kamtar, xokisor"
+      },
+      {
+       "tr": "alım gücü",
+       "uz": "sotib olish imkoniyati"
+      },
+      {
+       "tr": "ayakta durmak",
+       "uz": "yiqilmaslik"
+      },
+      {
+       "tr": "hoş karşılamak",
+       "uz": "yoqtirmoq, qabul qilmoq"
+      },
+      {
+       "tr": "kârlı çıkmak",
+       "uz": "foydali chiqmoq"
+      },
+      {
+       "tr": "yer almak",
+       "uz": "qatnashmoq, ishtirok etmoq"
+      },
+      {
+       "tr": "yol açmak",
+       "uz": "sabab bo‘lmoq"
+      },
+      {
+       "tr": "yüreği hop etmek",
+       "uz": "birdan qo‘rqib ketmoq"
       }
      ]
     }
@@ -7669,95 +8773,123 @@
      "words": [
       {
        "tr": "Buhar",
-       "uz": "buğ"
+       "uz": "bug‘"
       },
       {
        "tr": "Buruşuk",
        "uz": "qabarıq, burishgan"
       },
       {
-       "tr": "çarmıh",
+       "tr": "Çarmıh",
        "uz": "xoch"
       },
       {
-       "tr": "gelenek",
+       "tr": "Gelenek",
        "uz": "odat, urf-odat"
       },
       {
-       "tr": "gelir düzeyi",
-       "uz": "daromat tartibi, tizimi"
+       "tr": "Gelir düzeyi",
+       "uz": "daromad tartibi, tizimi"
       },
       {
-       "tr": "gözlem",
+       "tr": "Gözlem",
        "uz": "kuzatuv"
       },
       {
-       "tr": "hac",
-       "uz": "haj safarı"
+       "tr": "Hac",
+       "uz": "haj safari"
       },
       {
-       "tr": "hacı",
+       "tr": "Hacı",
        "uz": "hoji (haj safarini qilgan odam)"
       },
       {
-       "tr": "heves",
+       "tr": "Heves",
        "uz": "havas"
       },
       {
-       "tr": "ikon",
+       "tr": "İkon",
        "uz": "ikona belgisi"
       },
       {
-       "tr": "izlenim",
+       "tr": "İzlenim",
        "uz": "taassurot"
       },
       {
-       "tr": "karavan",
-       "uz": "karvon, (kartej ma’nosida"
+       "tr": "Karavan",
+       "uz": "karvon"
       },
       {
-       "tr": "kısıtlı",
-       "uz": "qisitli, cheklangan"
+       "tr": "Kısıtlı",
+       "uz": "cheklangan, qisitli"
       },
       {
-       "tr": "konukseverlik",
+       "tr": "Konukseverlik",
        "uz": "mehmonsevarlik"
       },
       {
-       "tr": "mütevazı",
-       "uz": "tavoze"
+       "tr": "Mütevazı",
+       "uz": "tavoze, kamtar"
       },
       {
-       "tr": "palet",
-       "uz": "palitrasi (ashyolarning"
+       "tr": "Palet",
+       "uz": "palitra"
       },
       {
-       "tr": "sanal",
-       "uz": "virtual (gerçekte yeri"
+       "tr": "Sanal",
+       "uz": "virtual, gerçekte var olmayan"
       },
       {
-       "tr": "sektör",
-       "uz": "tarmoq, soha (siz hangı"
+       "tr": "Sektör",
+       "uz": "soha, tarmoq"
       },
       {
-       "tr": "sektördesiniz",
-       "uz": "siz qaysi sohadasiz."
-      },
-      {
-       "tr": "Ben tarım sektörindeyim",
-       "uz": "men"
-      },
-      {
-       "tr": "şifa",
+       "tr": "Şifa",
        "uz": "shifo"
       },
       {
-       "tr": "pazarlamak",
-       "uz": "marketing, bozorga"
+       "tr": "Pazarlamak",
+       "uz": "marketing qilmoq, bozorga chiqarmoq"
       },
       {
-       "tr": "chiqarmoq, (pazarlama",
-       "uz": "çalışmaları"
+       "tr": "Tedirgin",
+       "uz": "bezovta"
+      },
+      {
+       "tr": "Tırabzan",
+       "uz": "panjara"
+      },
+      {
+       "tr": "Turizm elçisi",
+       "uz": "turizm elchisi"
+      },
+      {
+       "tr": "Yarımada",
+       "uz": "yarim orol"
+      },
+      {
+       "tr": "Bronzlaşma",
+       "uz": "bronzalashish"
+      },
+      {
+       "tr": "Bağlanmak",
+       "uz": "bog‘lanmoq"
+      },
+      {
+       "tr": "Elemek",
+       "uz": "yo‘q qilmoq, elakdan o‘tkazmoq"
+      },
+      {
+       "tr": "Keselemek",
+       "uz": "taramoq"
+      },
+      {
+       "tr": "Oyalamak",
+       "uz": "chalg‘itmoq"
+      },
+      {
+       "tr": "Kırılmak",
+       "uz": "xafa bo‘lmoq"
       }
      ]
     },
@@ -7765,303 +8897,255 @@
      "name": "2-unit",
      "words": [
       {
-       "tr": "şnorkel",
-       "uz": "shnorkel, suvga"
-      },
-      {
-       "tr": "tavla",
-       "uz": "narda"
-      },
-      {
-       "tr": "tedirgin",
-       "uz": "bezovta"
-      },
-      {
-       "tr": "tırabzan",
-       "uz": "panjara"
-      },
-      {
-       "tr": "turizm elçisi",
-       "uz": "turizm elchisi"
-      },
-      {
-       "tr": "yarımada",
-       "uz": "yarımorol"
-      },
-      {
-       "tr": "bronzlaşma",
-       "uz": "bronzalashish"
-      },
-      {
-       "tr": "elemek",
-       "uz": "yöq qilish, elaktan ötqazish"
-      },
-      {
-       "tr": "çek",
-       "uz": "yat -tortib olmoq, pull-out (tagi"
-      },
-      {
-       "tr": "incitmek",
-       "uz": "könglini"
-      },
-      {
-       "tr": "incimek",
-       "uz": "latiqmoq, xafa bölmoq"
-      },
-      {
-       "tr": "keselemek",
-       "uz": "taramoq, (kir çıkarmak"
-      },
-      {
-       "tr": "oyalamak",
-       "uz": "chalğitmoq (aldab nima"
-      },
-      {
        "tr": "Alarm",
        "uz": "budilnik, signalizatsiya"
       },
       {
-       "tr": "askerî",
-       "uz": "askarlarga xos, eng kam ish"
+       "tr": "Askerî",
+       "uz": "askarlarga xos"
       },
       {
-       "tr": "astronot",
-       "uz": "astronom"
+       "tr": "Astronot",
+       "uz": "astronavt"
       },
       {
-       "tr": "atari",
+       "tr": "Atari",
        "uz": "orqada"
       },
       {
-       "tr": "bağımlılık",
+       "tr": "Bağımlılık",
        "uz": "qaramlik"
       },
       {
-       "tr": "basın",
-       "uz": "gazeta, jurnal va bunga"
+       "tr": "Basın",
+       "uz": "gazeta, jurnal va bunga o‘xshash faoliyat"
       },
       {
-       "tr": "belgesel",
+       "tr": "Belgesel",
        "uz": "hujjatli"
       },
       {
-       "tr": "boynuz",
-       "uz": "shox (kulak boynuzu"
+       "tr": "Boynuz",
+       "uz": "shox"
       },
       {
-       "tr": "canavar",
-       "uz": "jonivor"
+       "tr": "Canavar",
+       "uz": "jonivor, yirtqich"
       },
       {
-       "tr": "cihaz",
-       "uz": "elektroniy jihoz"
+       "tr": "Cihaz",
+       "uz": "elektron jihoz"
       },
       {
-       "tr": "civar",
-       "uz": "yaqın, atrof"
+       "tr": "Civar",
+       "uz": "yaqin, atrof"
       },
       {
-       "tr": "çıktı",
-       "uz": "qoğozga chiqarib olingan"
+       "tr": "Çıktı",
+       "uz": "qog‘ozga chiqarib olingan ma’lumot"
       },
       {
-       "tr": "dokunmatik",
-       "uz": "sensirli"
+       "tr": "Dokunmatik",
+       "uz": "sensorli"
       },
       {
-       "tr": "esas",
+       "tr": "Esas",
        "uz": "asos, tag, zamin"
       },
       {
-       "tr": "etkin",
+       "tr": "Etkin",
        "uz": "samarali"
       },
       {
-       "tr": "etnografya",
+       "tr": "Etnografya",
        "uz": "etnografiya"
       },
       {
-       "tr": "fayton",
-       "uz": "foytun (ot arava)"
+       "tr": "Fayton",
+       "uz": "foyton (ot arava)"
       },
       {
-       "tr": "fevkalâde",
-       "uz": "favqulotta"
+       "tr": "Fevkalâde",
+       "uz": "favqulodda"
       },
       {
-       "tr": "folklorik",
-       "uz": "falklorga oid"
+       "tr": "Folklorik",
+       "uz": "folklorga oid"
       },
       {
-       "tr": "gar",
-       "uz": "ğor"
+       "tr": "Gar",
+       "uz": "g‘or"
       },
       {
-       "tr": "gezegen",
+       "tr": "Gezegen",
        "uz": "sayyora"
       },
       {
-       "tr": "harikulâde",
-       "uz": "ajoyib, ğaroyib"
+       "tr": "Harikulâde",
+       "uz": "ajoyib, g‘aroyib"
       },
       {
-       "tr": "ileti",
+       "tr": "İleti",
        "uz": "uzatma"
       },
       {
-       "tr": "kabin",
+       "tr": "Kabin",
        "uz": "kabina"
       },
       {
-       "tr": "kapasite",
-       "uz": "qamrov, qurshov, siğim"
+       "tr": "Kapasite",
+       "uz": "qamrov, sig‘im"
       },
       {
-       "tr": "kısa yol",
-       "uz": "qisqa yöl"
+       "tr": "Kısa yol",
+       "uz": "qisqa yo‘l"
       },
       {
-       "tr": "koleksiyon",
-       "uz": "kaleksiya"
+       "tr": "Koleksiyon",
+       "uz": "kolleksiya"
       },
       {
-       "tr": "kullanıcı",
-       "uz": "qöllanuvchi"
+       "tr": "Kullanıcı",
+       "uz": "foydalanuvchi"
       },
       {
-       "tr": "kurşun",
-       "uz": "öq (qörğishin öq)"
+       "tr": "Kurşun",
+       "uz": "o‘q"
       },
       {
-       "tr": "maden",
-       "uz": "madan (kömir, gaz, oltin"
+       "tr": "Maden",
+       "uz": "kon (ko‘mir, gaz, oltin)"
       },
       {
-       "tr": "masum",
-       "uz": "aybsiz, masum"
+       "tr": "Masum",
+       "uz": "aybsiz, begunoh"
       },
       {
-       "tr": "mesai",
+       "tr": "Mesai",
        "uz": "ish soati"
       },
       {
-       "tr": "misket",
+       "tr": "Misket",
        "uz": "marmar"
       },
       {
-       "tr": "mucit",
+       "tr": "Mucit",
        "uz": "ixtirochi"
       },
       {
-       "tr": "mülâkat",
-       "uz": "muloqot"
+       "tr": "Mülâkat",
+       "uz": "muloqot, suhbat"
       },
       {
        "tr": "Anmak",
        "uz": "eslamoq, xotirlamoq"
       },
       {
-       "tr": "ayak uydurmak",
+       "tr": "Ayak uydurmak",
        "uz": "moslashmoq"
       },
       {
-       "tr": "cızırdamak",
-       "uz": "shitirlash"
+       "tr": "Cızırdamak",
+       "uz": "shitirlamoq"
       },
       {
-       "tr": "olmak",
-       "uz": "qaram"
+       "tr": "Bağımlı olmak",
+       "uz": "qaram bo‘lmoq"
       },
       {
-       "tr": "savunmak",
-       "uz": "himoya qilish"
+       "tr": "Savunmak",
+       "uz": "himoya qilmoq"
       },
       {
-       "tr": "başa çıkmak",
-       "uz": "bilan ish yuritish"
+       "tr": "Başa çıkmak",
+       "uz": "uddasidan chiqmoq"
       },
       {
-       "tr": "sergilemek",
-       "uz": "saralamoq"
+       "tr": "Sergilemek",
+       "uz": "namoyish qilmoq"
       },
       {
-       "tr": "dili tutulmak",
+       "tr": "Dili tutulmak",
        "uz": "tili tutilmoq"
       },
       {
-       "tr": "tıklamak",
+       "tr": "Tıklamak",
        "uz": "bosmoq"
       },
       {
-       "tr": "geride bırakmak",
+       "tr": "Geride bırakmak",
        "uz": "orqada qoldirmoq"
       },
       {
-       "tr": "yönlendirmek",
+       "tr": "Yönlendirmek",
        "uz": "boshqarmoq"
       },
       {
-       "tr": "geride kalmak",
+       "tr": "Geride kalmak",
        "uz": "orqada qolmoq"
       },
       {
-       "tr": "hızına yetişememek",
-       "uz": "qadam tashlay"
+       "tr": "Hızına yetişememek",
+       "uz": "tezligiga yetisha olmaslik"
       },
       {
-       "tr": "temelini atmak",
-       "uz": "poydevorini qöymoq"
+       "tr": "Temelini atmak",
+       "uz": "poydevorini qo‘ymoq"
       },
       {
-       "tr": "özenli",
-       "uz": "qayğuradigan, mehribon"
+       "tr": "Özenli",
+       "uz": "qayg‘uradigan, mehribon"
       },
       {
-       "tr": "porselen",
+       "tr": "Porselen",
        "uz": "chinni"
       },
       {
-       "tr": "şeffaf",
+       "tr": "Şeffaf",
        "uz": "shaffof"
       },
       {
-       "tr": "şifre",
+       "tr": "Şifre",
        "uz": "parol, kod"
       },
       {
-       "tr": "takipçi",
-       "uz": "kuztuvchi"
+       "tr": "Takipçi",
+       "uz": "kuzatuvchi"
       },
       {
-       "tr": "telgraf",
+       "tr": "Tedirgin",
+       "uz": "bezovta"
+      },
+      {
+       "tr": "Telgraf",
        "uz": "telegraf"
       },
       {
-       "tr": "telsiz",
-       "uz": "ratsiya (simsiz aloqa)"
+       "tr": "Telsiz",
+       "uz": "ratsiya, simsiz aloqa"
       },
       {
-       "tr": "tuş",
-       "uz": "knopka, kalit"
+       "tr": "Tuş",
+       "uz": "tugma, kalit"
       },
       {
-       "tr": "tutucu",
+       "tr": "Tutucu",
        "uz": "konservativ"
       },
       {
-       "tr": "uzay",
+       "tr": "Uzay",
        "uz": "koinot, kosmos"
       },
       {
-       "tr": "veri",
-       "uz": "ma’lumotlar"
+       "tr": "Veri",
+       "uz": "ma’lumot"
       },
       {
-       "tr": "yakıt",
-       "uz": "yoqilği"
+       "tr": "Yakıt",
+       "uz": "yoqilg‘i"
       },
       {
-       "tr": "yazıcı",
+       "tr": "Yazıcı",
        "uz": "printer"
       }
      ]
@@ -8070,261 +9154,148 @@
      "name": "3-unit",
      "words": [
       {
-       "tr": "atılganlık",
-       "uz": "qat’iyyatlik, (öz fikrini"
+       "tr": "Atılganlık",
+       "uz": "qat’iyatlilik, o‘z fikrini himoya qilish"
       },
       {
-       "tr": "azimli",
-       "uz": "azimli"
+       "tr": "Azimli",
+       "uz": "azmli, qat’iyatli"
       },
       {
-       "tr": "barışçıl",
-       "uz": "tinch, tinchlik yöli"
+       "tr": "Barışçıl",
+       "uz": "tinch, tinchliksevar"
       },
       {
-       "tr": "bedensel",
+       "tr": "Bedensel",
        "uz": "tanaga oid"
       },
       {
-       "tr": "bulanık",
+       "tr": "Bulanık",
        "uz": "xira"
       },
       {
-       "tr": "çatışma",
-       "uz": "otishma"
+       "tr": "Çatışma",
+       "uz": "to‘qnashuv, janjal"
       },
       {
-       "tr": "dengeleyici",
-       "uz": "muvozanatni"
+       "tr": "Dengeleyici",
+       "uz": "muvozanatni saqlovchi"
       },
       {
-       "tr": "düşünsel",
-       "uz": "fikriy…"
+       "tr": "Düşünsel",
+       "uz": "fikriy"
       },
       {
-       "tr": "edepli",
+       "tr": "Edepli",
        "uz": "odobli"
       },
       {
-       "tr": "eğilim",
-       "uz": "egiluvchanlik"
+       "tr": "Eğilim",
+       "uz": "moyillik, egiluvchanlik"
       },
       {
-       "tr": "endişeli",
-       "uz": "xovotirli"
+       "tr": "Endişeli",
+       "uz": "xavotirli"
       },
       {
-       "tr": "esinti",
+       "tr": "Esinti",
        "uz": "shabada"
       },
       {
-       "tr": "fon",
-       "uz": "fon, jamğarma"
+       "tr": "Fon",
+       "uz": "fon, jamg‘arma"
       },
       {
-       "tr": "güdülenme",
-       "uz": "bolalatmoq"
+       "tr": "Güdülenme",
+       "uz": "motivatsiya, ruhlantirish"
       },
       {
-       "tr": "haz",
+       "tr": "Haz",
        "uz": "zavq"
       },
       {
-       "tr": "hile",
-       "uz": "xiyla-nayrang"
+       "tr": "Hile",
+       "uz": "hiyla, nayrang"
       },
       {
-       "tr": "ima",
+       "tr": "İma",
        "uz": "imo qilish, shama"
       },
       {
-       "tr": "iştah",
+       "tr": "İştah",
        "uz": "ishtaha"
       },
       {
-       "tr": "karamsar",
-       "uz": "pessimistik"
+       "tr": "Karamsar",
+       "uz": "pessimistik, umidsiz"
       },
       {
-       "tr": "kararlılık",
-       "uz": "qarorlilik, qattiyat"
+       "tr": "Kararlılık",
+       "uz": "qarorlilik, qat’iyat"
       },
       {
-       "tr": "kıtlık",
-       "uz": "ochlik, kamchilik, ochközlik"
+       "tr": "Kıtlık",
+       "uz": "ochlik, kamchilik"
       },
       {
-       "tr": "kifayetsiz",
-       "uz": "ochközlik, yeb-töymas"
+       "tr": "Kifayetsiz",
+       "uz": "yetarsiz, yetishmaydigan"
       },
       {
-       "tr": "matem",
+       "tr": "Matem",
        "uz": "motam, aza"
       },
       {
-       "tr": "mısra",
+       "tr": "Mısra",
        "uz": "misra, ikki qator she’r"
       },
       {
-       "tr": "mizaç",
+       "tr": "Mizaç",
        "uz": "temperament"
       },
       {
-       "tr": "mutasavvıf",
+       "tr": "Mutasavvıf",
        "uz": "tasavvufshunos"
       },
       {
-       "tr": "öğe",
+       "tr": "Öğe",
        "uz": "element, qism"
       },
       {
-       "tr": "ruhsal",
+       "tr": "Ruhsal",
        "uz": "ruhiy"
       },
       {
-       "tr": "seyrek",
+       "tr": "Seyrek",
        "uz": "kamdan-kam"
       },
       {
-       "tr": "tedirgin",
+       "tr": "Tedirgin",
        "uz": "bezovta"
       },
       {
-       "tr": "tepki",
-       "uz": "munosabat, …ga nisabatan"
+       "tr": "Tepki",
+       "uz": "munosabat, reaksiya"
       },
       {
-       "tr": "tutku",
-       "uz": "ehtiros, boğliqlik"
+       "tr": "Tutku",
+       "uz": "ehtiros, bog‘liqlik"
       },
       {
-       "tr": "ufuk",
+       "tr": "Ufuk",
        "uz": "ufq"
       },
       {
-       "tr": "yargı",
+       "tr": "Yargı",
        "uz": "hukm"
       },
       {
-       "tr": "yiğit",
+       "tr": "Yiğit",
        "uz": "yigit"
       },
       {
-       "tr": "zarif",
+       "tr": "Zarif",
        "uz": "nafis"
-      },
-      {
-       "tr": "sinirsel bozukluk",
-       "uz": "asabiylik"
-      }
-     ]
-    },
-    {
-     "name": "4-unit",
-     "words": [
-      {
-       "tr": "Yitirmek",
-       "uz": "yöqotmoq, yeb tugatmoq"
-      },
-      {
-       "tr": "akım",
-       "uz": "oqim"
-      },
-      {
-       "tr": "bağımlılık",
-       "uz": "qaramlik"
-      },
-      {
-       "tr": "bilinçli",
-       "uz": "ongli"
-      },
-      {
-       "tr": "çağ",
-       "uz": "davr, vaqt"
-      },
-      {
-       "tr": "desen",
-       "uz": "naqsh"
-      },
-      {
-       "tr": "geleneksel",
-       "uz": "an’anaviy"
-      },
-      {
-       "tr": "hazırcevap",
-       "uz": "hozirjavob"
-      },
-      {
-       "tr": "moda",
-       "uz": "moda"
-      },
-      {
-       "tr": "örgü",
-       "uz": "örgü"
-      },
-      {
-       "tr": "prensip",
-       "uz": "prensip"
-      },
-      {
-       "tr": "puantiye",
-       "uz": "nuqali bezak turi"
-      },
-      {
-       "tr": "sektör",
-       "uz": "sektir"
-      },
-      {
-       "tr": "stil",
-       "uz": "stil, tarz"
-      },
-      {
-       "tr": "şık",
-       "uz": "hashamatli"
-      },
-      {
-       "tr": "takıntı",
-       "uz": "takını (biror narsani"
-      },
-      {
-       "tr": "tarz",
-       "uz": "stil, tarz"
-      },
-      {
-       "tr": "tasarım",
-       "uz": "dizayn"
-      },
-      {
-       "tr": "tasarımcı",
-       "uz": "dizayner"
-      },
-      {
-       "tr": "tayyör",
-       "uz": "ayollarning jaket va"
-      },
-      {
-       "tr": "tulum",
-       "uz": "teri plash, Riza cholğu"
-      },
-      {
-       "tr": "vatka",
-       "uz": "vatka, pagon"
-      },
-      {
-       "tr": "duygusal zekâ",
-       "uz": "hissiy intelekt"
-      },
-      {
-       "tr": "Fısıldama",
-       "uz": "shivirlamoq"
-      },
-      {
-       "tr": "hayal kırıklığı",
-       "uz": "umidiszlik"
-      },
-      {
-       "tr": "Küreselleşmek",
-       "uz": "globallashuv"
       },
       {
        "tr": "Ertelemek",
@@ -8336,15 +9307,15 @@
       },
       {
        "tr": "Kapsamak",
-       "uz": "qamramoq, öz ichiga"
+       "uz": "qamramoq, o‘z ichiga olmoq"
       },
       {
        "tr": "Odaklanmak",
-       "uz": "diqqatli bölmoq"
+       "uz": "diqqatni jamlamoq"
       },
       {
        "tr": "Saldırganlaşmak",
-       "uz": "hujumkor"
+       "uz": "hujumkor bo‘lmoq"
       },
       {
        "tr": "Saptamak",
@@ -8359,8 +9330,16 @@
        "uz": "tinchlantirmoq"
       },
       {
-       "tr": "bosti",
-       "uz": "bosti qilmoq"
+       "tr": "Yitirmek",
+       "uz": "yo‘qotmoq"
+      },
+      {
+       "tr": "duygusal zekâ",
+       "uz": "hissiy intellekt"
+      },
+      {
+       "tr": "hayal kırıklığı",
+       "uz": "umidsizlik"
       },
       {
        "tr": "kılık kıyafet",
@@ -8372,19 +9351,120 @@
       },
       {
        "tr": "kalıtsal özellik",
-       "uz": "qoluvchi xususiyat"
+       "uz": "meros bo‘lib o‘tadigan xususiyat"
+      },
+      {
+       "tr": "sinirsel bozukluk",
+       "uz": "asabiy buzilish"
+      }
+     ]
+    },
+    {
+     "name": "4-unit",
+     "words": [
+      {
+       "tr": "Akım",
+       "uz": "oqim"
+      },
+      {
+       "tr": "Bağımlılık",
+       "uz": "qaramlik"
+      },
+      {
+       "tr": "Bilinçli",
+       "uz": "ongli"
+      },
+      {
+       "tr": "Çağ",
+       "uz": "davr, vaqt"
+      },
+      {
+       "tr": "Desen",
+       "uz": "naqsh"
+      },
+      {
+       "tr": "Geleneksel",
+       "uz": "an’anaviy"
+      },
+      {
+       "tr": "Hazırcevap",
+       "uz": "hozirjavob"
+      },
+      {
+       "tr": "Moda",
+       "uz": "moda"
+      },
+      {
+       "tr": "Örgü",
+       "uz": "to‘qima, o‘rilgan"
+      },
+      {
+       "tr": "Prensip",
+       "uz": "prinsip"
+      },
+      {
+       "tr": "Puantiye",
+       "uz": "nuqtali bezak turi"
+      },
+      {
+       "tr": "Sektör",
+       "uz": "sektor"
+      },
+      {
+       "tr": "Stil",
+       "uz": "uslub, tarz"
+      },
+      {
+       "tr": "Şık",
+       "uz": "hashamatli"
+      },
+      {
+       "tr": "Takıntı",
+       "uz": "o‘ziga bog‘liqlik, takrorlanuvchi fikr"
+      },
+      {
+       "tr": "Tarz",
+       "uz": "uslub, tarz"
+      },
+      {
+       "tr": "Tasarım",
+       "uz": "dizayn"
+      },
+      {
+       "tr": "Tasarımcı",
+       "uz": "dizayner"
+      },
+      {
+       "tr": "Tayyör",
+       "uz": "ayollar jaket va yubkadan iborat kiyim"
+      },
+      {
+       "tr": "Tulum",
+       "uz": "ish kiyimi, kombinezon"
+      },
+      {
+       "tr": "Vatka",
+       "uz": "yelka uchun to‘ldirgich"
+      },
+      {
+       "tr": "Fısıldama",
+       "uz": "shivirlash"
+      },
+      {
+       "tr": "Küreselleşmek",
+       "uz": "globallashmoq"
       },
       {
        "tr": "Sığmak",
-       "uz": "siğmoq, mos kelmoq"
+       "uz": "sig‘moq, mos kelmoq"
       },
       {
        "tr": "Takılmak",
-       "uz": "taqilmoq, qoqilmoq"
+       "uz": "qoqilmoq, atrofida aylanib yurmoq"
       },
       {
        "tr": "Tasarlamak",
-       "uz": "loyıhalamoq"
+       "uz": "loyihalamoq, dizaynini yaratmoq"
       },
       {
        "tr": "Yoğunlaşmak",
@@ -8396,51 +9476,43 @@
       },
       {
        "tr": "Yönelmek",
-       "uz": "yönalmoq"
+       "uz": "yo‘nalmoq"
       },
       {
-       "tr": "damgasını vurmak ele almak",
-       "uz": "qölga olish"
+       "tr": "damgasını vurmak",
+       "uz": "o‘z izini qoldirmoq"
       },
       {
-       "tr": "rivayet",
-       "uz": "rivoyat"
+       "tr": "ele almak",
+       "uz": "qo‘lga olmoq"
       },
       {
-       "tr": "sivri",
-       "uz": "uchiga chiqqan sari"
+       "tr": "gündemde kalmak",
+       "uz": "dolzarb bo‘lib qolmoq"
       },
       {
-       "tr": "soylu",
-       "uz": "oliyjanob"
+       "tr": "imaj oluşturmak",
+       "uz": "imij yaratmoq"
       },
       {
-       "tr": "söylenti",
-       "uz": "mishmish"
+       "tr": "nüfuz etmek",
+       "uz": "kirib bormoq, ta’sir qilmoq"
       },
       {
-       "tr": "şantiye",
-       "uz": "qurilish maydoni, biror"
+       "tr": "öncelik vermek",
+       "uz": "ustuvorlik bermoq"
       },
       {
-       "tr": "şifre",
-       "uz": "kod, parol"
+       "tr": "risk almak",
+       "uz": "xavf olmoq"
       },
       {
-       "tr": "tapınak",
-       "uz": "mabud, ichida tangriga"
+       "tr": "yok satmak",
+       "uz": "arzon sotmoq"
       },
       {
-       "tr": "zafer",
-       "uz": "ğalaba"
-      },
-      {
-       "tr": "zalim",
-       "uz": "shafqatsiz, zolim"
-      },
-      {
-       "tr": "Barındırmak",
-       "uz": "mezbonlik qilmoq"
+       "tr": "sahip çıkmak",
+       "uz": "ega chiqmoq"
       }
      ]
     },
@@ -8448,104 +9520,144 @@
      "name": "5-unit",
      "words": [
       {
-       "tr": "akustik",
+       "tr": "Akustik",
        "uz": "akustik"
       },
       {
-       "tr": "aristokrat",
+       "tr": "Aristokrat",
        "uz": "aristokrat"
       },
       {
-       "tr": "asıl",
-       "uz": "asil, asli"
+       "tr": "Asıl",
+       "uz": "asil, asosiy"
       },
       {
-       "tr": "atasözü",
+       "tr": "Atasözü",
        "uz": "maqol"
       },
       {
-       "tr": "bitkin",
-       "uz": "charchagan, charchab"
+       "tr": "Bitkin",
+       "uz": "charchagan, tugab qolgan"
       },
       {
-       "tr": "cenaze",
+       "tr": "Cenaze",
        "uz": "janoza, mayit"
       },
       {
-       "tr": "destan",
-       "uz": "dost2on"
+       "tr": "Destan",
+       "uz": "doston"
       },
       {
-       "tr": "dev",
-       "uz": "dev"
+       "tr": "Dev",
+       "uz": "dev, alp"
       },
       {
-       "tr": "fener",
-       "uz": "mash’al, mash’ala"
+       "tr": "Fener",
+       "uz": "mash’al"
       },
       {
-       "tr": "hafıza",
+       "tr": "Hafıza",
        "uz": "xotira"
       },
       {
-       "tr": "heykel",
+       "tr": "Heykel",
        "uz": "haykal"
       },
       {
-       "tr": "kaya",
+       "tr": "Kaya",
        "uz": "tosh, harsang tosh, qoya"
       },
       {
-       "tr": "kurban",
+       "tr": "Kurban",
        "uz": "qurbon"
       },
       {
-       "tr": "lakap",
+       "tr": "Lakap",
        "uz": "laqab, taqma ot"
       },
       {
-       "tr": "mermer",
+       "tr": "Mermer",
        "uz": "marmar"
       },
       {
-       "tr": "peri bacası",
-       "uz": "sel, suv toshqinidan"
+       "tr": "Peri bacası",
+       "uz": "suv toshqinidan keyin hosil bo‘ladigan qoya"
       },
       {
-       "tr": "piramit",
+       "tr": "Piramit",
        "uz": "piramida"
       },
       {
-       "tr": "çığlık atmak",
+       "tr": "Rivayet",
+       "uz": "rivoyat"
+      },
+      {
+       "tr": "Sivri",
+       "uz": "uchi o‘tkir, uchiga chiqqan"
+      },
+      {
+       "tr": "Soylu",
+       "uz": "oliyjanob"
+      },
+      {
+       "tr": "Söylenti",
+       "uz": "mish-mish"
+      },
+      {
+       "tr": "Şantiye",
+       "uz": "qurilish maydoni"
+      },
+      {
+       "tr": "Şifre",
+       "uz": "kod, parol"
+      },
+      {
+       "tr": "Tapınak",
+       "uz": "ibodatxona, sig‘inadigan joy"
+      },
+      {
+       "tr": "Zafer",
+       "uz": "g‘alaba"
+      },
+      {
+       "tr": "Zalim",
+       "uz": "shafqatsiz, zolim"
+      },
+      {
+       "tr": "Barındırmak",
+       "uz": "mezbonlik qilmoq, boqmoq"
+      },
+      {
+       "tr": "Çığlık atmak",
        "uz": "qichqirmoq"
       },
       {
-       "tr": "fokurdamak",
-       "uz": "pufaklashmoq"
+       "tr": "Fokurdamak",
+       "uz": "pufakchalab qaynamoq"
       },
       {
-       "tr": "kanıtlamak",
+       "tr": "Kanıtlamak",
        "uz": "isbotlamoq"
       },
       {
-       "tr": "sürmek",
+       "tr": "Sürmek",
        "uz": "surmoq, surkamoq"
       },
       {
-       "tr": "teklif etmek",
+       "tr": "Teklif etmek",
        "uz": "taklif qilmoq"
       },
       {
-       "tr": "tercih etmek",
-       "uz": "tanlov qilmoq"
+       "tr": "Tercih etmek",
+       "uz": "tanlov qilmoq, afzal bilmoq"
       },
       {
-       "tr": "yitirmek",
-       "uz": "yöqotmoq, bitirmoq"
+       "tr": "Yitirmek",
+       "uz": "yo‘qotmoq, tugatmoq"
       },
       {
        "tr": "anıt mezar",
-       "uz": "turba, xotira qabri"
+       "uz": "xotira qabri"
       },
       {
        "tr": "canına tak etmek",
@@ -8553,27 +9665,27 @@
       },
       {
        "tr": "gönlü ferman",
-       "uz": "yurak amri, qalb"
+       "uz": "yurak amri, qalb farmoni"
       },
       {
        "tr": "dinlememek",
-       "uz": "eshitmaslik, gapga"
+       "uz": "eshitmaslik, gapga quloq solmaslik"
       },
       {
        "tr": "gönlünü hoş tutmak",
-       "uz": "könglini"
+       "uz": "ko‘nglini xush tutmoq"
       },
       {
        "tr": "göz kamaştırmak",
-       "uz": "közni olmoq"
+       "uz": "ko‘zni qamashtirmoq"
       },
       {
        "tr": "katkı sağlamak",
-       "uz": "hissa qöshmoq"
+       "uz": "hissa qo‘shmoq"
       },
       {
        "tr": "anatomi",
-       "uz": "anatomya"
+       "uz": "anatomiya"
       },
       {
        "tr": "aykırılık",
@@ -8589,7 +9701,7 @@
       },
       {
        "tr": "baskı",
-       "uz": "1.bosim, 2.nashr"
+       "uz": "bosim, nashr"
       },
       {
        "tr": "bellek",
@@ -8597,11 +9709,7 @@
       },
       {
        "tr": "boğa",
-       "uz": "buqa, hökiz"
-      },
-      {
-       "tr": "cenaze",
-       "uz": "mayit, janoza"
+       "uz": "buqa, ho‘kiz"
       },
       {
        "tr": "cinayet",
@@ -8613,23 +9721,27 @@
       },
       {
        "tr": "denizatı",
-       "uz": "dengizoti"
+       "uz": "dengiz oti"
       },
       {
        "tr": "doruk",
-       "uz": "chöqqi"
+       "uz": "cho‘qqi"
       },
       {
        "tr": "erişkin",
        "uz": "kattalar"
       },
       {
+       "tr": "eskimo",
+       "uz": "eskimos"
+      },
+      {
        "tr": "fevkalade",
-       "uz": "favqulotta"
+       "uz": "favqulodda"
       },
       {
        "tr": "gayret",
-       "uz": "ğayrat"
+       "uz": "g‘ayrat"
       },
       {
        "tr": "gerekçe",
@@ -8637,7 +9749,7 @@
       },
       {
        "tr": "gösterge",
-       "uz": "körsatuv, körsatuvchi"
+       "uz": "ko‘rsatkich, ko‘rsatuvchi narsa"
       },
       {
        "tr": "gülünç",
@@ -8657,7 +9769,7 @@
       },
       {
        "tr": "itibar",
-       "uz": "etibor"
+       "uz": "e’tibor"
       },
       {
        "tr": "kaptan",
@@ -8673,7 +9785,7 @@
       },
       {
        "tr": "kiler",
-       "uz": "yertöla"
+       "uz": "yertola"
       },
       {
        "tr": "kova",
@@ -8685,11 +9797,15 @@
       },
       {
        "tr": "leğen",
-       "uz": "1.lagan, 2.havza"
+       "uz": "lagan, havza"
       },
       {
        "tr": "mat",
-       "uz": "1.mot, 2.gapira olmay"
+       "uz": "mot, gapira olmay qolish"
+      },
+      {
+       "tr": "matador",
+       "uz": "buqa kurashchisi"
       },
       {
        "tr": "muhterem",
@@ -8705,11 +9821,11 @@
       },
       {
        "tr": "okkalı",
-       "uz": "salmoqlı, salmoqdor"
+       "uz": "salmoqli"
       },
       {
        "tr": "olasılık",
-       "uz": "1.imkoniyat, 2.biror"
+       "uz": "imkoniyat"
       },
       {
        "tr": "omurilik",
@@ -8721,15 +9837,15 @@
       },
       {
        "tr": "öbür",
-       "uz": "keyingisi, boshqasi, (o bir"
+       "uz": "keyingisi, boshqasi"
       },
       {
        "tr": "pergel",
-       "uz": "kompaslar, sirkul"
+       "uz": "kompas, sirkul"
       },
       {
        "tr": "posa",
-       "uz": "1.pulpa, 2.suvi siqib olingan"
+       "uz": "pulpa, suvi siqib olingan chiqindi"
       },
       {
        "tr": "pürüzsüz",
@@ -8745,7 +9861,7 @@
       },
       {
        "tr": "şakak",
-       "uz": "chakka (qulo, köz, peshona"
+       "uz": "chakka"
       },
       {
        "tr": "usul",
@@ -8761,39 +9877,35 @@
       },
       {
        "tr": "aldatmak",
-       "uz": "xiyonat qilmoq (erkak va"
+       "uz": "xiyonat qilmoq"
       },
       {
        "tr": "algılamak",
-       "uz": "his qilish, sezish"
+       "uz": "his qilmoq, sezmoq"
       },
       {
        "tr": "aşmak",
-       "uz": "aşmak"
+       "uz": "oshmoq, ortiqcha bo‘lmoq"
       },
       {
        "tr": "ayıklamak",
-       "uz": "saralamoq, orasidan"
+       "uz": "saralamoq, ajratib olmoq"
       },
       {
        "tr": "azarlamak",
        "uz": "haqorat qilmoq"
       },
       {
-       "tr": "berabere kalmak",
-       "uz": "tenglikda qolib"
-      },
-      {
        "tr": "çatmak",
-       "uz": "tirishmoq, tirishtirmoq"
+       "uz": "tirishmoq, kermoq"
       },
       {
        "tr": "daldırmak",
-       "uz": "shönğitmoq, botirmoq"
+       "uz": "botirmoq"
       },
       {
        "tr": "pekiştirmek",
-       "uz": "börtirmoq, orttirmoq"
+       "uz": "mustahkamlamoq"
       },
       {
        "tr": "sahiplenmek",
@@ -8801,15 +9913,15 @@
       },
       {
        "tr": "sanmak",
-       "uz": "…deb öylamoq"
+       "uz": "deb o‘ylamoq"
       },
       {
        "tr": "takdir etmek",
-       "uz": "tan bermoq, tan"
+       "uz": "tan bermoq"
       },
       {
        "tr": "sıvazlamak",
-       "uz": "surkamoq, shivamoq"
+       "uz": "silamoq, shivamoq"
       },
       {
        "tr": "şaşmak",
@@ -8821,59 +9933,23 @@
       },
       {
        "tr": "tutuklamak",
-       "uz": "ushlab olmoq, tutqun"
+       "uz": "qamoqqa olmoq"
       },
       {
        "tr": "ummak",
-       "uz": "… deb yaxshi niyyat"
-      },
-      {
-       "tr": "büyümüş de küçülmüş",
-       "uz": "özi"
-      },
-      {
-       "tr": "dillere destan",
-       "uz": "tillarga doston"
-      },
-      {
-       "tr": "eser kalmamak evlat edinmek",
-       "uz": "asrab qolinmoq"
-      },
-      {
-       "tr": "iş güç sahibi",
-       "uz": "ishi bor odam"
-      },
-      {
-       "tr": "kafasına esmek",
-       "uz": "aqliga kelib"
-      },
-      {
-       "tr": "maymun olmak",
-       "uz": "mashara bölmoq"
-      },
-      {
-       "tr": "ruh ikizi",
-       "uz": "ruhiy yaqin bölgan jufti"
+       "uz": "umid qilmoq, yaxshi niyat qilmoq"
       },
       {
        "tr": "usanmak",
-       "uz": "mashaqqattan chekinib"
-      },
-      {
-       "tr": "taçsız kral",
-       "uz": "tojsiz shox bölmoq"
+       "uz": "charchamoq"
       },
       {
        "tr": "yakınmak",
-       "uz": "yonmoq, kuyib pishmoq"
-      },
-      {
-       "tr": "Uğurlar olsun",
-       "uz": "baxti ochiq bölsin"
+       "uz": "shikoyat qilmoq, yonmoq"
       },
       {
        "tr": "yanılmak",
-       "uz": "yanglishmoq, adashmoq"
+       "uz": "adashmoq"
       },
       {
        "tr": "yaralamak",
@@ -8881,15 +9957,67 @@
       },
       {
        "tr": "konmak",
-       "uz": "qönmoq"
+       "uz": "qo‘nmoq"
       },
       {
        "tr": "ağzına layık",
-       "uz": "oğziga mos"
+       "uz": "og‘ziga mos"
+      },
+      {
+       "tr": "başına devlet kuşu konmak",
+       "uz": "boshiga davlat qushi qo‘nmoq"
+      },
+      {
+       "tr": "berabere kalmak",
+       "uz": "tenglikda qolmoq"
+      },
+      {
+       "tr": "cehennem ol",
+       "uz": "jahannam bo‘l"
+      },
+      {
+       "tr": "dillere destan",
+       "uz": "tillarga doston"
+      },
+      {
+       "tr": "eser kalmamak",
+       "uz": "iz qolmaslik"
+      },
+      {
+       "tr": "evlat edinmek",
+       "uz": "asrab olmoq"
+      },
+      {
+       "tr": "iş güç sahibi",
+       "uz": "ishi bor odam"
+      },
+      {
+       "tr": "kafasına esmek",
+       "uz": "aqliga kelmoq"
+      },
+      {
+       "tr": "maymun olmak",
+       "uz": "masxara bo‘lmoq"
+      },
+      {
+       "tr": "ruh ikizi",
+       "uz": "ruhiy yaqin jufti"
+      },
+      {
+       "tr": "taçsız kral",
+       "uz": "tojsiz shoh"
+      },
+      {
+       "tr": "uğurlar olsun",
+       "uz": "omad yor bo‘lsin"
       },
       {
        "tr": "üstesinden gelmek",
-       "uz": "uddasşdan"
+       "uz": "uddasidan chiqmoq"
+      },
+      {
+       "tr": "yolun açık olsun",
+       "uz": "yo‘ling ochiq bo‘lsin"
       }
      ]
     }
@@ -8907,7 +10035,7 @@
       },
       {
        "tr": "Alarm",
-       "uz": "qönğiroq, budilnik"
+       "uz": "qo‘ng‘iroq, budilnik"
       },
       {
        "tr": "Aşama",
@@ -8915,7 +10043,7 @@
       },
       {
        "tr": "ateş saati",
-       "uz": "olov vaqti, olov"
+       "uz": "olov vaqti, olov soati"
       },
       {
        "tr": "atılgan",
@@ -8927,15 +10055,15 @@
       },
       {
        "tr": "ayrıntı",
-       "uz": "detal"
+       "uz": "detal, batafsil"
       },
       {
        "tr": "barınma",
-       "uz": "saqlanmoq"
+       "uz": "saqlanish, boshpana"
       },
       {
        "tr": "beklenti",
-       "uz": "kutilma, kutilgan biror"
+       "uz": "kutilgan natija yoki umid"
       },
       {
        "tr": "Cıva",
@@ -8947,35 +10075,35 @@
       },
       {
        "tr": "Çelimsiz",
-       "uz": "kuchsiz"
+       "uz": "kuchsiz, ozg‘in"
       },
       {
        "tr": "Devre",
-       "uz": "davra,davr"
+       "uz": "davra, davr"
       },
       {
        "tr": "Düzenek",
-       "uz": "tuzilgan tartib sistema"
+       "uz": "tuzilgan tartib, sistema"
       },
       {
        "tr": "Felç",
-       "uz": "falch"
+       "uz": "falaj, shol"
       },
       {
        "tr": "Göç",
-       "uz": "köchmanchilik, muhojirot"
+       "uz": "ko‘chmanchilik, muhojirot"
       },
       {
        "tr": "güneş saati",
-       "uz": "quyosh soat, quyosh"
+       "uz": "quyosh soati"
       },
       {
        "tr": "güneş yılı",
-       "uz": "quyosh yili, quyosh yil"
+       "uz": "quyosh yili"
       },
       {
        "tr": "hasat",
-       "uz": "hasat"
+       "uz": "hosil yig‘ish"
       },
       {
        "tr": "heves",
@@ -8986,52 +10114,12 @@
        "uz": "hijriy"
       },
       {
-       "tr": "uygarlık",
-       "uz": "madaaniyat , manaviyat"
-      },
-      {
-       "tr": "yöre",
-       "uz": "atrof, tevarak, muhit"
-      },
-      {
-       "tr": "buğulanmak",
-       "uz": "buğlanmoq"
-      },
-      {
-       "tr": "çırpınmak",
-       "uz": "tölğanmoq"
-      },
-      {
-       "tr": "doğrulmak",
-       "uz": "töğirlamoq"
-      },
-      {
-       "tr": "düzenlemek",
-       "uz": "tuzatish, tartiblamoq"
-      },
-      {
-       "tr": "eritmek",
-       "uz": "eritmoq"
-      },
-      {
-       "tr": "iletmek",
-       "uz": "yetkazmoq"
-      },
-      {
-       "tr": "ilişkilendirmek",
-       "uz": "aloqa qurmoq"
-      },
-      {
-       "tr": "istifade etmek",
-       "uz": "istefo qilmoq"
-      },
-      {
        "tr": "hürmetli",
        "uz": "hurmatli"
       },
       {
        "tr": "ibre",
-       "uz": "öq, nayza, mil"
+       "uz": "o‘q, nayza, mil"
       },
       {
        "tr": "ipucu",
@@ -9043,7 +10131,7 @@
       },
       {
        "tr": "işitme engelli",
-       "uz": "eshitish qobilyati"
+       "uz": "eshitish qobiliyati cheklangan, kar"
       },
       {
        "tr": "kadran",
@@ -9071,7 +10159,7 @@
       },
       {
        "tr": "mekanizma",
-       "uz": "mexanizma"
+       "uz": "mexanizm"
       },
       {
        "tr": "mermer",
@@ -9079,7 +10167,7 @@
       },
       {
        "tr": "metal",
-       "uz": "metal"
+       "uz": "metall"
       },
       {
        "tr": "mil",
@@ -9091,11 +10179,11 @@
       },
       {
        "tr": "periyot",
-       "uz": "davr.zamon"
+       "uz": "davr, zamon"
       },
       {
        "tr": "piyanist",
-       "uz": "piyaninachi"
+       "uz": "pianinochi"
       },
       {
        "tr": "pusula",
@@ -9103,19 +10191,19 @@
       },
       {
        "tr": "rutin",
-       "uz": "odatiy, odatdagi, bir xil"
+       "uz": "odatiy, odatdagi"
       },
       {
        "tr": "sağır",
-       "uz": "kar, sağir"
+       "uz": "kar"
       },
       {
        "tr": "saydam",
-       "uz": "tiniq, shafof"
+       "uz": "tiniq, shaffof"
       },
       {
        "tr": "sihirbaz",
-       "uz": "sehirgar"
+       "uz": "sehrgar"
       },
       {
        "tr": "sponsor",
@@ -9131,15 +10219,63 @@
       },
       {
        "tr": "teorik",
-       "uz": "teorik"
+       "uz": "nazariy"
       },
       {
-       "tr": "kılmak",
-       "uz": "ehtimollilik"
+       "tr": "tüyo",
+       "uz": "maslahat, tavsiya, shpargalka"
+      },
+      {
+       "tr": "uygarlık",
+       "uz": "madaniyat, ma’naviyat"
+      },
+      {
+       "tr": "yöre",
+       "uz": "atrof, tevarak, muhit"
+      },
+      {
+       "tr": "buğulanmak",
+       "uz": "bug‘lanmoq"
+      },
+      {
+       "tr": "çırpınmak",
+       "uz": "tirishmoq, harakat qilmoq"
+      },
+      {
+       "tr": "doğrulmak",
+       "uz": "to‘g‘rilanmoq"
+      },
+      {
+       "tr": "düzenlemek",
+       "uz": "tartiblamoq, tuzatmoq"
+      },
+      {
+       "tr": "eritmek",
+       "uz": "eritmoq"
+      },
+      {
+       "tr": "iletmek",
+       "uz": "yetkazmoq"
+      },
+      {
+       "tr": "ilişkilendirmek",
+       "uz": "aloqa qurmoq"
+      },
+      {
+       "tr": "istifade etmek",
+       "uz": "foydalanmoq"
+      },
+      {
+       "tr": "kaygılanmak",
+       "uz": "qayg‘urmoq, tashvishlanmoq"
+      },
+      {
+       "tr": "olanaklı kılmak",
+       "uz": "imkon yaratmoq"
       },
       {
        "tr": "sözleşmek",
-       "uz": "kelishmoq"
+       "uz": "kelishmoq, va’dalashmoq"
       },
       {
        "tr": "takışmak",
@@ -9147,7 +10283,7 @@
       },
       {
        "tr": "tasarlamak",
-       "uz": "dizain"
+       "uz": "loyihalamoq, yaratmoq"
       },
       {
        "tr": "taşmak",
@@ -9167,11 +10303,23 @@
       },
       {
        "tr": "zonklamak",
-       "uz": "löqillamoq"
+       "uz": "lo‘qillamoq"
+      },
+      {
+       "tr": "başını kaşıyacak zamanı olmamak",
+       "uz": "boshini qashishga vaqti yo‘q"
+      },
+      {
+       "tr": "bir şeyi lehine çevirmek",
+       "uz": "o‘z foydasiga o‘zgartirmoq"
+      },
+      {
+       "tr": "bir şeyin temelini atmak",
+       "uz": "narsaning tamal toshini qo‘ymoq"
       },
       {
        "tr": "birisini ekmek",
-       "uz": "bir kishini kuttirib"
+       "uz": "bir kishini kutdirib qo‘ymoq"
       },
       {
        "tr": "çekip gitmek",
@@ -9179,7 +10327,7 @@
       },
       {
        "tr": "ilgi duymak",
-       "uz": "e’tibor körmoq"
+       "uz": "e’tibor bermoq"
       },
       {
        "tr": "ilham vermek",
@@ -9187,31 +10335,31 @@
       },
       {
        "tr": "kalbi küt küt atmak",
-       "uz": "yuragi duk duk"
+       "uz": "yuragi duk-duk urmoq"
       },
       {
-       "tr": "uyandırmak",
-       "uz": "qiziqish"
+       "tr": "merak uyandırmak",
+       "uz": "qiziqish uyg‘otmoq"
       },
       {
        "tr": "para canlısı",
-       "uz": "pul desa öladigan"
+       "uz": "pul desa o‘ladigan"
       },
       {
        "tr": "renk katmak",
-       "uz": "rangi chiqmoq, rangi"
+       "uz": "rangi chiqmoq"
       },
       {
-       "tr": "gerilmek",
-       "uz": "asablari"
+       "tr": "sinirleri gerilmek",
+       "uz": "asablari taranglashmoq"
       },
       {
-       "tr": "kaybetmek",
-       "uz": "umidini"
+       "tr": "ümidini kaybetmek",
+       "uz": "umidini yo‘qotmoq"
       },
       {
-       "tr": "olmak",
-       "uz": "yopishqoq"
+       "tr": "yapış yapış olmak",
+       "uz": "yopishqoq bo‘lmoq"
       },
       {
        "tr": "zaman almak",
@@ -9219,15 +10367,15 @@
       },
       {
        "tr": "zaman harcamak",
-       "uz": "vaqt sarflash"
+       "uz": "vaqt sarflamoq"
       },
       {
        "tr": "zaman kaybetmek",
-       "uz": "vaqt yöqotmoq"
+       "uz": "vaqt yo‘qotmoq"
       },
       {
        "tr": "zaman öldürmek",
-       "uz": "vaqtni ötqazish"
+       "uz": "vaqtni o‘tkazmoq"
       }
      ]
     },
@@ -9235,211 +10383,211 @@
      "name": "2-unit",
      "words": [
       {
-       "tr": "eser",
+       "tr": "Eser",
        "uz": "asar"
       },
       {
-       "tr": "faz",
-       "uz": "bosqichi"
+       "tr": "Faz",
+       "uz": "bosqich"
       },
       {
-       "tr": "gazel",
-       "uz": "ğazal"
+       "tr": "Gazel",
+       "uz": "g‘azal"
       },
       {
-       "tr": "gerdanlık",
+       "tr": "Gerdanlık",
        "uz": "zebigardon"
       },
       {
-       "tr": "antrenman",
-       "uz": "mashğulot"
+       "tr": "Antrenman",
+       "uz": "mashg‘ulot"
       },
       {
-       "tr": "gözbebeği",
-       "uz": "köz qorachiği"
+       "tr": "Gözbebeği",
+       "uz": "ko‘z qorachig‘i"
       },
       {
-       "tr": "antropolog",
+       "tr": "Antropolog",
        "uz": "antropolog"
       },
       {
-       "tr": "güvercin",
+       "tr": "Güvercin",
        "uz": "kabutar"
       },
       {
-       "tr": "ayet",
+       "tr": "Ayet",
        "uz": "oyat"
       },
       {
-       "tr": "hakiki",
+       "tr": "Hakiki",
        "uz": "haqiqiy"
       },
       {
-       "tr": "bağlılık",
-       "uz": "boğliqlik, qaramlik"
+       "tr": "Bağlılık",
+       "uz": "bog‘liqlik, qaramlik"
       },
       {
-       "tr": "harikulade",
+       "tr": "Harikulade",
        "uz": "xoriqulodda, favqulodda"
       },
       {
-       "tr": "belirti",
+       "tr": "Belirti",
        "uz": "belgi, alomat, nishona"
       },
       {
-       "tr": "hasılı",
+       "tr": "Hasılı",
        "uz": "qisqasi"
       },
       {
-       "tr": "bilgin",
+       "tr": "Bilgin",
        "uz": "bilimdon, olim"
       },
       {
-       "tr": "bilhassa",
-       "uz": "xususan"
+       "tr": "Bilhassa",
+       "uz": "xususan, ayniqsa"
       },
       {
-       "tr": "bilinçaltı",
+       "tr": "Bilinçaltı",
        "uz": "ong osti"
       },
       {
-       "tr": "hormon",
-       "uz": "garmon (ichki sekretsiya"
+       "tr": "Hormon",
+       "uz": "garmon"
       },
       {
-       "tr": "cefa",
+       "tr": "Cefa",
        "uz": "jafo"
       },
       {
-       "tr": "ıstırap",
+       "tr": "Istırap",
        "uz": "iztirob"
       },
       {
-       "tr": "cihaz",
-       "uz": "jihoz (elektronik, mexanik…)"
+       "tr": "Cihaz",
+       "uz": "jihoz"
       },
       {
-       "tr": "içtenlik",
-       "uz": "samimiylik, samimiyat"
+       "tr": "İçtenlik",
+       "uz": "samimiyat"
       },
       {
-       "tr": "çekingen",
-       "uz": "uylachang, tortinchoq"
+       "tr": "Çekingen",
+       "uz": "uyalchang, tortinchoq"
       },
       {
-       "tr": "ilham",
-       "uz": "ilom"
+       "tr": "İlham",
+       "uz": "ilhom"
       },
       {
-       "tr": "derviş",
+       "tr": "Derviş",
        "uz": "darvesh"
       },
       {
-       "tr": "imkân",
+       "tr": "İmkân",
        "uz": "imkon"
       },
       {
-       "tr": "dizgin",
+       "tr": "Dizgin",
        "uz": "tizgin"
       },
       {
-       "tr": "irtibat",
-       "uz": "aloqa, boğlanish"
+       "tr": "İrtibat",
+       "uz": "aloqa, bog‘lanish"
       },
       {
-       "tr": "dörtnala",
-       "uz": "chopqir, choptirib, yeldirib"
+       "tr": "Dörtnala",
+       "uz": "chopqir, yeldirib"
       },
       {
-       "tr": "ispat",
+       "tr": "İspat",
        "uz": "isbot"
       },
       {
-       "tr": "edep",
+       "tr": "Edep",
        "uz": "odob"
       },
       {
-       "tr": "izlenim",
-       "uz": "tassurot"
+       "tr": "İzlenim",
+       "uz": "taassurot"
       },
       {
-       "tr": "emniyet kemeri",
+       "tr": "Emniyet kemeri",
        "uz": "xavfsizlik kamari"
       },
       {
-       "tr": "kalender",
+       "tr": "Kalender",
        "uz": "qalandar"
       },
       {
-       "tr": "kanaat",
-       "uz": "qanot"
+       "tr": "Kanaat",
+       "uz": "qanoat"
       },
       {
-       "tr": "öz",
-       "uz": "öz, asl"
+       "tr": "Öz",
+       "uz": "asl, o‘zi"
       },
       {
-       "tr": "karışım",
+       "tr": "Karışım",
        "uz": "qorishma"
       },
       {
-       "tr": "pisi",
+       "tr": "Pisi",
        "uz": "mushuk (bola tilida)"
       },
       {
-       "tr": "katot",
+       "tr": "Katot",
        "uz": "manfiy zaryadlangan elektrod"
       },
       {
-       "tr": "ikizi",
-       "uz": "ruhiy"
+       "tr": "İkizi",
+       "uz": "egizagi"
       },
       {
-       "tr": "kaynak",
-       "uz": "mana, adabiyotlar"
+       "tr": "Kaynak",
+       "uz": "manba, adabiyotlar"
       },
       {
-       "tr": "salınım",
-       "uz": "1.tebratnish"
+       "tr": "Salınım",
+       "uz": "tebranish"
       },
       {
-       "tr": "kıvılcım",
-       "uz": "uchqun, olov zarrasi"
+       "tr": "Kıvılcım",
+       "uz": "uchqun"
       },
       {
-       "tr": "kıymet",
+       "tr": "Kıymet",
        "uz": "qiymat"
       },
       {
-       "tr": "samanyolu",
-       "uz": "somon yöli"
+       "tr": "Samanyolu",
+       "uz": "somon yo‘li"
       },
       {
-       "tr": "kimya",
+       "tr": "Kimya",
        "uz": "kimyo"
       },
       {
-       "tr": "kramp",
-       "uz": "tomir tortishish, tirishish"
+       "tr": "Kramp",
+       "uz": "tomir tortishishi"
       },
       {
-       "tr": "sanki",
-       "uz": "xuddi, misol, göyoki"
+       "tr": "Sanki",
+       "uz": "xuddi, go‘yo"
       },
       {
-       "tr": "saplantı",
-       "uz": "miyyaga ötirib qolgan fikr"
+       "tr": "Saplantı",
+       "uz": "miyaga o‘rnashib qolgan fikr"
       },
       {
-       "tr": "kusursuz",
+       "tr": "Kusursuz",
        "uz": "qusursiz, kamchiliksiz"
       },
       {
-       "tr": "seyran",
-       "uz": "sayron, sayir tamoshalar."
+       "tr": "Seyran",
+       "uz": "sayr, tomosha"
       },
       {
-       "tr": "kuşkucu",
+       "tr": "Kuşkucu",
        "uz": "shubhachi"
       },
       {
@@ -9447,8 +10595,8 @@
        "uz": "sir"
       },
       {
-       "tr": "yıldız",
-       "uz": "dumli"
+       "tr": "Yıldız",
+       "uz": "dumli yulduz"
       },
       {
        "tr": "Sırça",
@@ -9456,10 +10604,10 @@
       },
       {
        "tr": "Sine",
-       "uz": "siyna, kökrak"
+       "uz": "siyna, ko‘krak"
       },
       {
-       "tr": "lisan",
+       "tr": "Lisan",
        "uz": "til"
       },
       {
@@ -9467,15 +10615,15 @@
        "uz": "sitam"
       },
       {
-       "tr": "lunapark",
-       "uz": "atraksiyonli park"
+       "tr": "Lunapark",
+       "uz": "atraksionli park"
       },
       {
        "tr": "Sükûnet",
        "uz": "sukunat"
       },
       {
-       "tr": "maharet",
+       "tr": "Maharet",
        "uz": "mahorat"
       },
       {
@@ -9483,7 +10631,7 @@
        "uz": "ta’bir"
       },
       {
-       "tr": "makam",
+       "tr": "Makam",
        "uz": "maqom, lavozim"
       },
       {
@@ -9491,7 +10639,7 @@
        "uz": "taqdir, qismat"
       },
       {
-       "tr": "maksat",
+       "tr": "Maksat",
        "uz": "maqsad"
       },
       {
@@ -9499,176 +10647,148 @@
        "uz": "vasvasali, vahimali"
       },
       {
-       "tr": "mânâ",
-       "uz": "ma’no, mani"
+       "tr": "Mânâ",
+       "uz": "ma’no"
       },
       {
        "tr": "Tasavvuf",
        "uz": "tasavvuf"
       },
       {
-       "tr": "manevî",
-       "uz": "manaviy"
+       "tr": "Manevî",
+       "uz": "ma’naviy"
       },
       {
        "tr": "Tavır",
        "uz": "tavr, xatti-harakat"
       },
       {
-       "tr": "mecnun",
+       "tr": "Mecnun",
        "uz": "majnun"
       },
       {
-       "tr": "mektep",
-       "uz": "maktub"
+       "tr": "Mektep",
+       "uz": "maktab"
       },
       {
        "tr": "Tedavül",
-       "uz": "muomalada"
+       "uz": "muomalada bo‘lish"
       },
       {
-       "tr": "molekül",
-       "uz": "malekula"
+       "tr": "Molekül",
+       "uz": "molekula"
       },
       {
        "tr": "Tekke",
-       "uz": "döppi"
+       "uz": "xonaqoh"
       },
       {
-       "tr": "muhatap",
-       "uz": "hamsuhbat, suhbatdosh"
+       "tr": "Muhatap",
+       "uz": "suhbatdosh"
       },
       {
        "tr": "Tepki",
-       "uz": "aks tasir, javob"
+       "uz": "aks ta’sir, javob"
       },
       {
-       "tr": "mülakat",
-       "uz": "muloqot, suhbat"
+       "tr": "Mülakat",
+       "uz": "suhbat"
       },
       {
        "tr": "Teslimiyet",
-       "uz": "taslim bölish"
+       "uz": "taslim bo‘lish"
       },
       {
-       "tr": "müsaade",
-       "uz": "izn, ijozat"
+       "tr": "Müsaade",
+       "uz": "ruxsat"
       },
       {
        "tr": "Tez",
-       "uz": "tez, disertatsiya, ilmiy ish"
+       "uz": "tez, dissertatsiya"
       },
       {
-       "tr": "nahoş",
-       "uz": "nohush, xunuk, köngilsiz"
+       "tr": "Nahoş",
+       "uz": "noxush, xunuk"
       },
       {
        "tr": "Tutku",
-       "uz": "ehtiros, kuchli his tuyğu"
+       "uz": "ehtiros"
       },
       {
-       "tr": "nasip",
+       "tr": "Nasip",
        "uz": "nasib"
       },
       {
        "tr": "Tüberküloz",
-       "uz": "tuberkiloz"
+       "uz": "sil kasalligi"
       },
       {
-       "tr": "nazik",
-       "uz": "nozik, nazokatli, mört, qaltis"
+       "tr": "Nazik",
+       "uz": "nozik, nazokatli"
       },
       {
        "tr": "Ultraviyole",
-       "uz": "ultirabinafsha"
+       "uz": "ultrabinafsha"
       },
       {
-       "tr": "ne denli",
-       "uz": "sababli"
+       "tr": "Ne denli",
+       "uz": "qanchalik"
       },
       {
        "tr": "Uyum",
-       "uz": "hamohanglik, uyğunlik"
+       "uz": "hamohanglik, uyg‘unlik"
       },
       {
-       "tr": "niyaz",
-       "uz": "niyoz, yolvorish, ötinish"
+       "tr": "Niyaz",
+       "uz": "iltijo, yolvorish"
       },
       {
        "tr": "Vefa",
        "uz": "vafo"
       },
       {
-       "tr": "nörotik",
-       "uz": "nevragoliyaga"
+       "tr": "Nörotik",
+       "uz": "nevrotik"
       },
       {
-       "tr": "övgü",
+       "tr": "Övgü",
        "uz": "maqtov, alqov"
       },
       {
-       "tr": "vicdan azabı",
+       "tr": "Vicdan azabı",
        "uz": "vijdon azobi"
       },
       {
-       "tr": "yiğit",
+       "tr": "Yiğit",
        "uz": "yigit"
       },
       {
-       "tr": "zemin",
+       "tr": "Zemin",
        "uz": "zamin"
       },
       {
-       "tr": "zikir",
-       "uz": "zikr, eslamoq, qayd qilmoq"
+       "tr": "Zikir",
+       "uz": "zikr, eslash"
       },
       {
-       "tr": "ziyade",
-       "uz": "ziyoda, ortiq"
-      },
-      {
-       "tr": "kanıtlamak",
-       "uz": "dalillamoq, isbot"
-      },
-      {
-       "tr": "kasılmak",
-       "uz": "kasmoq, yopilib olish"
+       "tr": "Ziyade",
+       "uz": "ortiq"
       },
       {
        "tr": "aşk olsun",
-       "uz": "ashk bölsin"
+       "uz": "ashk bo‘lsin"
       },
       {
-       "tr": "keyfime",
-       "uz": "kayfimga"
+       "tr": "değmeyin keyfime",
+       "uz": "kayfimga tegmang"
       },
       {
-       "tr": "katlanmak",
-       "uz": "chidamoq, qöshilmoq"
-      },
-      {
-       "tr": "oymak",
-       "uz": "öymoq"
-      },
-      {
-       "tr": "övmek",
-       "uz": "maqtamoq"
-      },
-      {
-       "tr": "düşürmemek",
-       "uz": "tilidan"
-      },
-      {
-       "tr": "püskürtmek",
-       "uz": "purkatmoq"
+       "tr": "dilinden düşürmemek",
+       "uz": "tilidan tushirmaslik"
       },
       {
        "tr": "dillerde dolaşmak",
-       "uz": "tilma til bölish"
-      },
-      {
-       "tr": "seyre dalmak",
-       "uz": "berilib ketmoq"
+       "uz": "hamma tilida bo‘lmoq"
       },
       {
        "tr": "kafayı yemek",
@@ -9676,51 +10796,31 @@
       },
       {
        "tr": "lanet olsun",
-       "uz": "lanat bölsin"
-      },
-      {
-       "tr": "salgılamak",
-       "uz": "sirleş"
+       "uz": "la’nat bo‘lsin"
       },
       {
        "tr": "payını almak",
-       "uz": "ulushuni olmoq"
-      },
-      {
-       "tr": "sınıflandırmak",
-       "uz": "tasnif qilmoq"
+       "uz": "ulushini olmoq"
       },
       {
        "tr": "temelini atmak",
-       "uz": "tamalini qöymoq"
-      },
-      {
-       "tr": "sürüklemek",
-       "uz": "sudramoq, tortmoq"
+       "uz": "tamalini qo‘ymoq"
       },
       {
        "tr": "Adamak",
        "uz": "atamoq, nazr qilmoq"
       },
       {
-       "tr": "süzülmek",
-       "uz": "suzilmoq, noz ishva"
-      },
-      {
        "tr": "Aksetmek",
-       "uz": "aksetmoq"
-      },
-      {
-       "tr": "tatmin etmek",
-       "uz": "qoniqtirmoq"
+       "uz": "aks etmoq"
       },
       {
        "tr": "Depolamak",
-       "uz": "zahiralamoq"
+       "uz": "zaxiralamoq"
       },
       {
        "tr": "Deşmek",
-       "uz": "teşmoq"
+       "uz": "teshmoq"
       },
       {
        "tr": "Fırlatmak",
@@ -9732,23 +10832,11 @@
       },
       {
        "tr": "Harmanlamak",
-       "uz": "xirmon kötarmoq"
+       "uz": "xirmon ko‘tarmoq"
       },
       {
        "tr": "iddia etmek",
-       "uz": "iddao qilish"
-      },
-      {
-       "tr": "tercih etmek",
-       "uz": "tanlamoq, afsal"
-      },
-      {
-       "tr": "ummak",
-       "uz": "umid qilmoq, taxmin"
-      },
-      {
-       "tr": "yakarmak",
-       "uz": "yolvormoq, ötinmoq"
+       "uz": "da’vo qilmoq"
       },
       {
        "tr": "isyan etmek",
@@ -9757,6 +10845,66 @@
       {
        "tr": "işlemek",
        "uz": "ishlamoq, ishlov bermoq"
+      },
+      {
+       "tr": "kanıtlamak",
+       "uz": "isbotlamoq"
+      },
+      {
+       "tr": "kasılmak",
+       "uz": "qisqarmoq, yopilib olmoq"
+      },
+      {
+       "tr": "katlanmak",
+       "uz": "chidamoq, qo‘shilmoq"
+      },
+      {
+       "tr": "oymak",
+       "uz": "o‘ymoq"
+      },
+      {
+       "tr": "övmek",
+       "uz": "maqtamoq"
+      },
+      {
+       "tr": "püskürtmek",
+       "uz": "purkatmoq"
+      },
+      {
+       "tr": "salgılamak",
+       "uz": "ajratmoq"
+      },
+      {
+       "tr": "seyre dalmak",
+       "uz": "berilib tomosha qilmoq"
+      },
+      {
+       "tr": "sınıflandırmak",
+       "uz": "tasnif qilmoq"
+      },
+      {
+       "tr": "sürüklemek",
+       "uz": "sudramoq, tortmoq"
+      },
+      {
+       "tr": "süzülmek",
+       "uz": "suzilmoq, noz-ishva qilmoq"
+      },
+      {
+       "tr": "tatmin etmek",
+       "uz": "qoniqtirmoq"
+      },
+      {
+       "tr": "tercih etmek",
+       "uz": "tanlamoq, afzal ko‘rmoq"
+      },
+      {
+       "tr": "ummak",
+       "uz": "umid qilmoq"
+      },
+      {
+       "tr": "yakarmak",
+       "uz": "yolvormoq, iltijo qilmoq"
       }
      ]
     },
@@ -9764,208 +10912,256 @@
      "name": "3-unit",
      "words": [
       {
-       "tr": "yorum",
+       "tr": "Yorum",
        "uz": "izoh, sharh"
       },
       {
-       "tr": "zarf",
-       "uz": "1. Konvert 2.ravish"
+       "tr": "Zarf",
+       "uz": "konvert, ravish"
       },
       {
-       "tr": "yaygın",
+       "tr": "Yaygın",
        "uz": "keng tarqalgan"
       },
       {
-       "tr": "tempo",
-       "uz": "temp"
+       "tr": "Tempo",
+       "uz": "tempo, sur’at"
       },
       {
-       "tr": "hâkimiyet",
-       "uz": "hokimyat"
+       "tr": "Hâkimiyet",
+       "uz": "hokimiyat"
       },
       {
-       "tr": "kıtlık",
-       "uz": "ochlik"
+       "tr": "Kıtlık",
+       "uz": "ochlik, tanqislik"
       },
       {
-       "tr": "iman",
-       "uz": "imon"
+       "tr": "İman",
+       "uz": "iymon"
       },
       {
-       "tr": "kısırlık",
+       "tr": "Kısırlık",
        "uz": "bepushtlik"
       },
       {
-       "tr": "muhtaç",
+       "tr": "Muhtaç",
        "uz": "muhtoj, ehtiyojmand"
       },
       {
-       "tr": "geçersiz",
-       "uz": "yaroqsiz"
+       "tr": "Geçersiz",
+       "uz": "yaroqsiz, haqiqiy emas"
       },
       {
-       "tr": "köken",
+       "tr": "Köken",
        "uz": "kelib chiqish, asos"
       },
       {
-       "tr": "gelişigüzel",
+       "tr": "Gelişigüzel",
        "uz": "tasodifiy"
       },
       {
-       "tr": "kesin",
+       "tr": "Kesin",
        "uz": "aniq"
       },
       {
-       "tr": "hayırsever",
+       "tr": "Hayırsever",
        "uz": "xayrsevar"
       },
       {
-       "tr": "itiraz etmek",
+       "tr": "İtiraz etmek",
        "uz": "e’tiroz bildirmoq"
       },
       {
-       "tr": "nalbant",
+       "tr": "Nalbant",
        "uz": "taqachi"
       },
       {
-       "tr": "felaket",
+       "tr": "Felaket",
        "uz": "falokat"
       },
       {
-       "tr": "aşırı doz",
-       "uz": "haddan oriq dozani"
+       "tr": "Aşırı doz",
+       "uz": "haddan ortiq doza"
       },
       {
-       "tr": "çeyiz",
+       "tr": "Çeyiz",
        "uz": "sep"
       },
       {
-       "tr": "malvarlığı",
+       "tr": "Malvarlığı",
        "uz": "mol-dunyo"
       },
       {
-       "tr": "huzurevi",
-       "uz": "qaryalar uyi"
+       "tr": "Huzurevi",
+       "uz": "qariyalar uyi"
       },
       {
-       "tr": "uğraşı",
-       "uz": "kasb, faoliyat"
+       "tr": "Uğraşı",
+       "uz": "kasb, mashg‘ulot"
       },
       {
-       "tr": "kabartma",
-       "uz": "yengilik, pahmoq"
+       "tr": "Kabartma",
+       "uz": "pishiriladigan xamir, ko‘pik"
       },
       {
-       "tr": "pul",
-       "uz": "1. Shtamp 2.maydalangan"
+       "tr": "Pul",
+       "uz": "pul, shtamp"
       },
       {
-       "tr": "zar",
-       "uz": "zar"
+       "tr": "Zar",
+       "uz": "zar, kub"
       },
       {
-       "tr": "karşılıklı",
-       "uz": "qarama-qarshi"
+       "tr": "Karşılıklı",
+       "uz": "o‘zaro, qarama-qarshi"
       },
       {
-       "tr": "enteresan",
-       "uz": "qiziqarli, ğaroyib"
+       "tr": "Enteresan",
+       "uz": "qiziqarli, g‘aroyib"
       },
       {
-       "tr": "karşılık olarak",
-       "uz": "evaziga, qarshiligi"
+       "tr": "Karşılık olarak",
+       "uz": "evaziga, javoban"
       },
       {
-       "tr": "sunmak",
-       "uz": "taqdim etish"
+       "tr": "Sunmak",
+       "uz": "taqdim etmoq"
       },
       {
-       "tr": "kebe",
+       "tr": "Kebe",
        "uz": "peshtaxta"
       },
       {
-       "tr": "ummak",
-       "uz": "umid qilmoq, kutmoq"
+       "tr": "Değişken",
+       "uz": "o‘zgaruvchan"
       },
       {
-       "tr": "katlanmak",
-       "uz": "chidamoq"
+       "tr": "Seçkin",
+       "uz": "ajralib turadigan, tanlab olingan"
       },
       {
-       "tr": "yakınmak",
-       "uz": "norozilik bildirmoq"
-      },
-      {
-       "tr": "suratını asmak",
-       "uz": "qovoq osmoq"
-      },
-      {
-       "tr": "sıkıntı çekmek",
-       "uz": "qiyinchilik körmoq"
-      },
-      {
-       "tr": "ileri geri konuşmak",
-       "uz": "past balan"
-      },
-      {
-       "tr": "değişken",
-       "uz": "özgaruvchan"
-      },
-      {
-       "tr": "geri çevirmek",
-       "uz": "qaytarmoq, qabul"
-      },
-      {
-       "tr": "seçkin",
-       "uz": "ajralib turadigan, tanlab"
-      },
-      {
-       "tr": "ele geçmek",
-       "uz": "asr bölmoq, qölga"
-      },
-      {
-       "tr": "tabut",
+       "tr": "Tabut",
        "uz": "tobut"
       },
       {
-       "tr": "yaşayıp gitmek",
-       "uz": "yashab ketmoq, öz"
+       "tr": "Desteklemek",
+       "uz": "qo‘llab-quvvatlamoq"
       },
       {
        "tr": "Sıkılmak",
        "uz": "siqilmoq"
       },
       {
-       "tr": "iş işten geçmek",
-       "uz": "ğish qoliptan"
+       "tr": "Özetlemek",
+       "uz": "qisqacha bayon qilmoq"
       },
       {
-       "tr": "Özetlemek",
-       "uz": "qisqacha boyon qilmoq"
+       "tr": "İlişkilendirmek",
+       "uz": "bog‘lamoq"
+      },
+      {
+       "tr": "Ayırt etmek",
+       "uz": "ajratmoq"
+      },
+      {
+       "tr": "Çek bozdurmak",
+       "uz": "chekni pulga aylantirmoq"
+      },
+      {
+       "tr": "Katlanmak",
+       "uz": "chidamoq"
+      },
+      {
+       "tr": "Yakınmak",
+       "uz": "norozilik bildirmoq"
+      },
+      {
+       "tr": "suratını asmak",
+       "uz": "qovog‘ini osmoq"
+      },
+      {
+       "tr": "sıkıntı çekmek",
+       "uz": "qiyinchilik ko‘rmoq"
+      },
+      {
+       "tr": "ileri geri konuşmak",
+       "uz": "past-baland gapirmoq"
+      },
+      {
+       "tr": "geri çevirmek",
+       "uz": "qaytarmoq"
+      },
+      {
+       "tr": "ele geçmek",
+       "uz": "qo‘lga tushmoq"
+      },
+      {
+       "tr": "yaşayıp gitmek",
+       "uz": "yashab ketmoq"
+      },
+      {
+       "tr": "iş işten geçmek",
+       "uz": "ish kechikmoq"
+      },
+      {
+       "tr": "şeref vermek",
+       "uz": "sharaf bermoq"
       },
       {
        "tr": "aman dilemek",
        "uz": "omonlik tilamoq"
       },
       {
-       "tr": "Desteklemek",
-       "uz": "qöllab quvvatlamoq"
+       "tr": "ümidi kaybolmak",
+       "uz": "umidi yo‘qolmoq"
       },
       {
        "tr": "kılık değiştirmek",
-       "uz": "1.ust boshini"
+       "uz": "qiyofasini o‘zgartirmoq"
       },
       {
        "tr": "işleri yolunda olmak",
-       "uz": "ishlari joyida"
+       "uz": "ishlari joyida bo‘lmoq"
       },
       {
        "tr": "hale düşmek",
-       "uz": "1.yomon ahvolga"
+       "uz": "ahvoli og‘irlashmoq"
+      },
+      {
+       "tr": "onaylamak",
+       "uz": "tasdiqlamoq"
       },
       {
        "tr": "uzak durmak",
        "uz": "uzoq turmoq"
+      },
+      {
+       "tr": "başını dinlemek",
+       "uz": "boshini dam oldirmoq"
+      },
+      {
+       "tr": "adım atmak",
+       "uz": "qadam tashlamoq"
+      },
+      {
+       "tr": "küçük düşünmek",
+       "uz": "tor doirada fikr yuritmoq"
+      },
+      {
+       "tr": "peşini bırakmamak",
+       "uz": "izini quvmoq"
+      },
+      {
+       "tr": "süzülüp gitmek",
+       "uz": "sassiz ketmoq"
+      },
+      {
+       "tr": "gözünü yükseklere dikmek",
+       "uz": "yuqori marralarga ko‘z tikmoq"
+      },
+      {
+       "tr": "hamle yapmak",
+       "uz": "hujum qilmoq"
       }
      ]
     },
@@ -9978,7 +11174,7 @@
       },
       {
        "tr": "Analitik",
-       "uz": "analiştik"
+       "uz": "tahliliy"
       },
       {
        "tr": "Arşın",
@@ -9986,7 +11182,7 @@
       },
       {
        "tr": "Arzuhal",
-       "uz": "arzu hol, shikoyat"
+       "uz": "shikoyat ariza"
       },
       {
        "tr": "Arzuhalci",
@@ -9994,7 +11190,7 @@
       },
       {
        "tr": "aşırı makyaj",
-       "uz": "haddan ortiq makyaj"
+       "uz": "haddan ortiq makiyaj"
       },
       {
        "tr": "atanma",
@@ -10002,7 +11198,7 @@
       },
       {
        "tr": "avuç",
-       "uz": "huvush, kift"
+       "uz": "kaft, kift"
       },
       {
        "tr": "biçare",
@@ -10022,7 +11218,7 @@
       },
       {
        "tr": "çırak",
-       "uz": "yordamchi shogirt"
+       "uz": "shogird, yordamchi"
       },
       {
        "tr": "dart",
@@ -10030,7 +11226,7 @@
       },
       {
        "tr": "dava",
-       "uz": "1.da’vo, 2.oliy maqsad"
+       "uz": "da’vo, oliy maqsad"
       },
       {
        "tr": "esna",
@@ -10042,43 +11238,19 @@
       },
       {
        "tr": "hasır",
-       "uz": "böyra"
+       "uz": "boyra"
       },
       {
        "tr": "hekim",
        "uz": "tabib, shifokor"
       },
       {
-       "tr": "adım atmak",
-       "uz": "qadam tashlamoq"
-      },
-      {
-       "tr": "küçük düşünmek",
-       "uz": "kichik öylash"
-      },
-      {
-       "tr": "peşini bırakmamak",
-       "uz": "izini quvish"
-      },
-      {
-       "tr": "süzülüp gitmek",
-       "uz": "sassiz, ovozsiz"
-      },
-      {
-       "tr": "gözünü yükseklere dikmek",
-       "uz": "yuqori"
-      },
-      {
-       "tr": "hamle yapmak",
-       "uz": "hamla qilmoq"
-      },
-      {
        "tr": "heybetli",
-       "uz": "habaytli"
+       "uz": "haybatli"
       },
       {
        "tr": "ıstırab",
-       "uz": "istirob"
+       "uz": "iztirob"
       },
       {
        "tr": "imaj",
@@ -10086,15 +11258,15 @@
       },
       {
        "tr": "iskemle",
-       "uz": "kursi, örindiq"
+       "uz": "kursi, o‘rindiq"
       },
       {
        "tr": "izin tezkeresi",
-       "uz": "ruxatnoma, izin"
+       "uz": "ruxsatnoma"
       },
       {
        "tr": "kadı",
-       "uz": "kadi"
+       "uz": "qozi"
       },
       {
        "tr": "kama",
@@ -10106,7 +11278,7 @@
       },
       {
        "tr": "külliye",
-       "uz": "köpleks, kulliya"
+       "uz": "majmua"
       },
       {
        "tr": "makam",
@@ -10122,19 +11294,19 @@
       },
       {
        "tr": "motivasyon",
-       "uz": "mativatsiya"
+       "uz": "motivatsiya"
       },
       {
        "tr": "mülakat",
-       "uz": "muloqot, suhbat, aloqa"
+       "uz": "muloqot, suhbat"
       },
       {
        "tr": "organizasyon",
-       "uz": "tashkil etilgan"
+       "uz": "tashkil etilgan narsa"
       },
       {
        "tr": "rütbe",
-       "uz": "daraja, rütbe"
+       "uz": "daraja, unvon"
       },
       {
        "tr": "satır",
@@ -10142,11 +11314,11 @@
       },
       {
        "tr": "sektör",
-       "uz": "soha, yönalish, bölim"
+       "uz": "soha, yo‘nalish"
       },
       {
        "tr": "staj",
-       "uz": "staj, amaliyot"
+       "uz": "amaliyot"
       },
       {
        "tr": "sütun",
@@ -10158,7 +11330,7 @@
       },
       {
        "tr": "uçuk kıyafet",
-       "uz": "uchuq ust bosh"
+       "uz": "uchuq ust-bosh"
       },
       {
        "tr": "unvan",
@@ -10166,27 +11338,63 @@
       },
       {
        "tr": "üstat",
-       "uz": "ustoz, usta, ustod"
+       "uz": "ustoz, usta"
       },
       {
        "tr": "vizyon",
-       "uz": "körish, qarash, yondashish"
+       "uz": "ko‘rish, qarash"
       },
       {
        "tr": "yasal süreç",
-       "uz": "taqiqlangan mudat"
+       "uz": "belgilangan muddat"
       },
       {
        "tr": "zulüm",
-       "uz": "zulum, uqubat"
+       "uz": "zulm, uqubat"
       },
       {
        "tr": "artış göstermek",
-       "uz": "ösish körsatmoq"
+       "uz": "o‘sish ko‘rsatmoq"
       },
       {
        "tr": "arz etmek",
-       "uz": "1.arz etmoq, shikoyat"
+       "uz": "arz qilmoq, shikoyat qilmoq"
+      },
+      {
+       "tr": "benimsemek",
+       "uz": "o‘zlashtirmoq, ega chiqmoq"
+      },
+      {
+       "tr": "çare aramak",
+       "uz": "imkon qidirmoq"
+      },
+      {
+       "tr": "kanaat getirmek",
+       "uz": "yordam keltirmoq"
+      },
+      {
+       "tr": "ölçüp biçmek",
+       "uz": "o‘lchab bichmoq"
+      },
+      {
+       "tr": "uğraşmak",
+       "uz": "ovora bo‘lmoq, band bo‘lmoq"
+      },
+      {
+       "tr": "delik deşik etmek",
+       "uz": "ilma-teshik qilmoq"
+      },
+      {
+       "tr": "derdine çare olmak",
+       "uz": "dardiga darmon bo‘lmoq"
+      },
+      {
+       "tr": "emri başı üstüne",
+       "uz": "buyruq bosh ustiga"
+      },
+      {
+       "tr": "ipler koptu",
+       "uz": "rishtalar uzildi"
       }
      ]
     },
@@ -10203,19 +11411,19 @@
       },
       {
        "tr": "mantar",
-       "uz": "qöziqorin"
+       "uz": "qo‘ziqorin"
       },
       {
        "tr": "denetlenme",
-       "uz": "sinab körish, tajriba"
+       "uz": "sinab ko‘rish, tajriba"
       },
       {
        "tr": "kısıtlanma",
-       "uz": "qisitlash"
+       "uz": "cheklash"
       },
       {
        "tr": "olgu",
-       "uz": "hodisa"
+       "uz": "hodisa, voqea"
       },
       {
        "tr": "bilinçaltı",
@@ -10223,11 +11431,11 @@
       },
       {
        "tr": "propaganda",
-       "uz": "propaganda"
+       "uz": "targ‘ibot"
       },
       {
        "tr": "ideoloji",
-       "uz": "idealogiya"
+       "uz": "mafkura"
       },
       {
        "tr": "şahsiyet",
@@ -10243,15 +11451,15 @@
       },
       {
        "tr": "versiyon",
-       "uz": "versiya, variyant"
+       "uz": "versiya, variant"
       },
       {
        "tr": "gala",
-       "uz": "premyere, gala"
+       "uz": "tantanali kecha, gala"
       },
       {
        "tr": "şelale",
-       "uz": "sharshara, fantan"
+       "uz": "sharshara, fontan"
       },
       {
        "tr": "trajikomik",
@@ -10259,39 +11467,11 @@
       },
       {
        "tr": "orijinal",
-       "uz": "arginal, haqiqiy"
-      },
-      {
-       "tr": "çare aramak",
-       "uz": "imkon qidirmoq"
-      },
-      {
-       "tr": "ölçüp biçmek",
-       "uz": "ölchab bichmoq"
-      },
-      {
-       "tr": "uğraşmak",
-       "uz": "ovora bölmoq, band"
-      },
-      {
-       "tr": "delik deşik etmek",
-       "uz": "ilma teshik"
-      },
-      {
-       "tr": "derdine çare olmak",
-       "uz": "dardiga"
-      },
-      {
-       "tr": "emri başı üstüne",
-       "uz": "buyruq bosh"
-      },
-      {
-       "tr": "ipler koptu",
-       "uz": "rishtalar uzildi"
+       "uz": "asl, haqiqiy"
       },
       {
        "tr": "bobin",
-       "uz": "lasan"
+       "uz": "g‘altak"
       },
       {
        "tr": "mülkiyet",
@@ -10303,15 +11483,15 @@
       },
       {
        "tr": "garip",
-       "uz": "ğarib, ğalati"
+       "uz": "g‘arib, g‘alati"
       },
       {
        "tr": "tapu",
-       "uz": "mülk guvohnomasi, egalik"
+       "uz": "mulk guvohnomasi"
       },
       {
        "tr": "hariç",
-       "uz": "tashqari, shu jumladan"
+       "uz": "tashqari, bundan tashqari"
       },
       {
        "tr": "kritik",
@@ -10319,7 +11499,7 @@
       },
       {
        "tr": "müthiş",
-       "uz": "muthish"
+       "uz": "dahshatli, ajoyib"
       },
       {
        "tr": "smokin",
@@ -10335,15 +11515,19 @@
       },
       {
        "tr": "gladyatör",
-       "uz": "gladiyator"
+       "uz": "gladiator"
       },
       {
        "tr": "uğruna",
-       "uz": "uchun, hotirasiga, atab"
+       "uz": "uchun, hurmatiga, atab"
       },
       {
        "tr": "doküman",
        "uz": "hujjat"
+      },
+      {
+       "tr": "düzenek",
+       "uz": "tuzilma, mexanizm"
       },
       {
        "tr": "tribün",
@@ -10351,7 +11535,7 @@
       },
       {
        "tr": "bağlam",
-       "uz": "konteks, boğliqlik"
+       "uz": "kontekst, bog‘liqlik"
       },
       {
        "tr": "uzantı",
@@ -10366,20 +11550,16 @@
        "uz": "mintaqa"
       },
       {
-       "tr": "olgu",
-       "uz": "hodisa, voqea"
-      },
-      {
        "tr": "örgü",
-       "uz": "trikotaj, örilgan"
+       "uz": "trikotaj, to‘qilgan narsa"
       },
       {
        "tr": "restore edilmek",
-       "uz": "rezitor qilmish"
+       "uz": "tiklanmoq"
       },
       {
        "tr": "sınırlı tutmak",
-       "uz": "chegarali tutish"
+       "uz": "chegaralab tutmoq"
       },
       {
        "tr": "dönüşmek",
@@ -10387,11 +11567,15 @@
       },
       {
        "tr": "kılavuzluk etmek",
-       "uz": "rahbarlik"
+       "uz": "yo‘lboshchilik qilmoq"
       },
       {
        "tr": "yansımak",
-       "uz": "aks ettirish"
+       "uz": "aks etmoq"
+      },
+      {
+       "tr": "olgunlaşmak",
+       "uz": "yetilmoq"
       },
       {
        "tr": "tutturmak",
@@ -10399,23 +11583,23 @@
       },
       {
        "tr": "canı gönülden",
-       "uz": "jonu köngildan"
+       "uz": "jonu-dildan"
       },
       {
        "tr": "göz önüne serilmek",
-       "uz": "ajralib turish"
+       "uz": "ko‘z o‘ngida namoyon bo‘lmoq"
       },
       {
        "tr": "çığır açmak",
-       "uz": "yangi zamin ochmoq"
+       "uz": "yangi yo‘l ochmoq"
       },
       {
        "tr": "iki laf etmek",
-       "uz": "ikki oğiz gapirmoq"
+       "uz": "ikki og‘iz gapirmoq"
       },
       {
        "tr": "gün ışığına çıkarmak",
-       "uz": "yoeuğ"
+       "uz": "yorug‘likka chiqarmoq"
       },
       {
        "tr": "ilham almak",
@@ -10423,19 +11607,19 @@
       },
       {
        "tr": "peşine düşmek",
-       "uz": "iziga tushmoq"
+       "uz": "izidan tushmoq"
       },
       {
        "tr": "bir şeyde hakkı olmak",
-       "uz": "birir"
+       "uz": "haqqi bo‘lmoq"
       },
       {
        "tr": "sönük kalmak",
-       "uz": "sönmish holda"
+       "uz": "xiralashib qolmoq"
       },
       {
        "tr": "kanun çıkarmak",
-       "uz": "qonun"
+       "uz": "qonun chiqarmoq"
       },
       {
        "tr": "işe girişmek",
@@ -10448,7 +11632,7 @@
      "words": [
       {
        "tr": "Tevazu",
-       "uz": "tavoze"
+       "uz": "tavoze, kamtarlik"
       },
       {
        "tr": "İhtiras",
@@ -10456,7 +11640,7 @@
       },
       {
        "tr": "Muhakeme",
-       "uz": "muhokama"
+       "uz": "muhokama, tahlil"
       },
       {
        "tr": "Bilinç",
@@ -10472,7 +11656,7 @@
       },
       {
        "tr": "Şuur",
-       "uz": "shuur"
+       "uz": "shuur, ong"
       },
       {
        "tr": "Nahoş",
@@ -10480,15 +11664,15 @@
       },
       {
        "tr": "İşitsel",
-       "uz": "eshitish"
+       "uz": "eshitish bilan bog‘liq"
       },
       {
        "tr": "Görsel",
-       "uz": "körish"
+       "uz": "ko‘rish bilan bog‘liq"
       },
       {
        "tr": "Oran",
-       "uz": "nisbat, nisbatan"
+       "uz": "nisbat"
       },
       {
        "tr": "Duyu",
@@ -10508,7 +11692,7 @@
       },
       {
        "tr": "Faktör",
-       "uz": "omil, faktir"
+       "uz": "omil, faktor"
       },
       {
        "tr": "Kalifiye",
@@ -10516,19 +11700,19 @@
       },
       {
        "tr": "Bileşke",
-       "uz": "natijasi"
+       "uz": "natija, yakun"
       },
       {
        "tr": "Entelektüel",
-       "uz": "intelektual"
+       "uz": "intellektual"
       },
       {
        "tr": "Uygar",
-       "uz": "madaniyatli, madaniy"
+       "uz": "madaniyatli, madaniy rivojlangan"
       },
       {
        "tr": "Yetkinlik",
-       "uz": "malaka, …"
+       "uz": "malaka, qobiliyat"
       },
       {
        "tr": "Ütopik",
@@ -10536,11 +11720,15 @@
       },
       {
        "tr": "Arınmak",
-       "uz": "qutilmoq, ayrilmoq"
+       "uz": "qutulmoq, tozalanmoq"
       },
       {
        "tr": "İrtibatlandırmak",
-       "uz": "aloqa qilish"
+       "uz": "aloqa qilmoq"
+      },
+      {
+       "tr": "Yapılandırmak",
+       "uz": "sozlamoq, tuzmoq"
       }
      ]
     }

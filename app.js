@@ -362,7 +362,23 @@ function playOnline(t) {
   const a = new Audio('https://translate.google.com/translate_tts?ie=UTF-8&tl=tr&client=tw-ob&q=' + encodeURIComponent(t));
   a.play().catch(() => toast('Ovoz chiqmadi. Internet yoki brauzer ruxsatini tekshiring'));
 }
+function audioName(t) {
+  return Array.from(new TextEncoder().encode(t)).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+let audioMap = null;
+function loadAudio() {
+  if (audioMap) return Promise.resolve(audioMap);
+  return fetch('audio.json', { cache: 'force-cache' }).then(r => r.json()).then(m => (audioMap = m)).catch(() => (audioMap = {}));
+}
 function speak(t) {
+  if (!t) return;
+  loadAudio().then(m => {
+    const b = m[audioName(t)];
+    if (!b) return speakSystem(t);
+    new Audio('data:audio/mpeg;base64,' + b).play().catch(() => speakSystem(t));
+  });
+}
+function speakSystem(t) {
   if (!t) return;
   if (!('speechSynthesis' in window)) return playOnline(t);
   const go = () => {
@@ -550,6 +566,7 @@ document.addEventListener('keydown', e => {
 });
 
 if ('speechSynthesis' in window) { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => {}; }
+loadAudio();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 initTheme().then(async () => {
   const snd = await DB.meta('sound'); soundOn = snd ? snd.v : true; updSound();
