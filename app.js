@@ -177,6 +177,14 @@ async function giveConsent() {
   if (error) return toast('Saqlashda xatolik: ' + error.message);
   document.getElementById('consent')?.remove();
   toast('Rahmat! Ma’lumotlaringiz saqlandi');
+  route();
+}
+function renderGate() {
+  app.innerHTML = `<section class="panel center"><h2>Xush kelibsiz!</h2>
+    <p class="muted">Ilovadan foydalanish uchun Google akkaunt bilan kiring.</p>
+    <p class="small muted">Faqat ism, email va kirish sanasi saqlanadi. Lug‘at va o‘rganish natijalari qurilmangizda qoladi.</p>
+    <div class="row" style="justify-content:center"><button data-act="auth">Google bilan kirish</button></div>
+    <p class="small"><a href="#/privacy">Maxfiylik siyosati</a></p></section>`;
 }
 function renderPrivacy() {
   app.innerHTML = `<section class="panel"><h2>Maxfiylik siyosati</h2>
@@ -240,7 +248,9 @@ function previewHTML(rows) {
 
 // ---------- Views ----------
 async function route() {
+  if (supa && !me) { await refreshMe(); updAcct(); }
   const [, page, id] = (location.hash || '#/').split('/');
+  if (supa && !me && page !== 'privacy') return renderGate();
   if (page === 'new') return renderNew();
   if (page === 'study') return renderStudy(id);
   if (page === 'edit') return renderEdit(id);
