@@ -125,6 +125,84 @@ function openSplit(levelName, unitIdx) {
   window._split = { levelName, unitIdx, close: () => wrap.remove() };
 }
 
+// ---------- Hisob (Google bilan kirish) ----------
+const SB_URL = 'https://hbotrdcuxfgtgvvcvkcc.supabase.co';
+const SB_KEY = 'sb_publishable_2MCMmEIpcZzn7t1GY0CjEg_ppFFmnQ8';
+const ADMIN_EMAIL = 'humoyunfayzullayev43@gmail.com';
+const supa = (window.supabase && window.supabase.createClient) ? window.supabase.createClient(SB_URL, SB_KEY) : null;
+let me = null;
+
+async function refreshMe() {
+  if (!supa) return null;
+  try { const { data } = await supa.auth.getSession(); me = data.session ? data.session.user : null; }
+  catch { me = null; }
+  return me;
+}
+function updAcct() {
+  const b = document.getElementById('acct');
+  if (!b) return;
+  b.textContent = me ? '↩ Chiqish' : '👤 Kirish';
+  b.title = me ? me.email : 'Google bilan kirish';
+}
+async function loginGoogle() {
+  if (!supa) return toast('Kirish hozir ishlamaydi');
+  await supa.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname } });
+}
+async function logout() {
+  if (supa) await supa.auth.signOut();
+  me = null; updAcct(); route();
+}
+async function ensureConsent() {
+  if (!supa || !me) return;
+  const { data } = await supa.from('profiles').select('consent_at').eq('id', me.id).maybeSingle();
+  if (data && data.consent_at) return;
+  const wrap = document.createElement('div');
+  wrap.className = 'modal';
+  wrap.id = 'consent';
+  wrap.innerHTML = `<div class="modalbox"><h2>Maxfiylik va rozilik</h2>
+    <p>Ilovadan foydalanish uchun quyidagilar saqlanadi: <b>ism</b>, <b>email</b> va <b>kirish sanasi</b>. Telefon raqami so‘ralmaydi, boshqa shaxsiy ma’lumot yig‘ilmaydi.</p>
+    <p>Lug‘at va o‘rganish natijalari bu yerda saqlanmaydi, ular faqat sizning qurilmangizda qoladi.</p>
+    <p class="small"><a href="#/privacy" data-act="consent-close">To‘liq maxfiylik siyosati</a></p>
+    <div class="row"><button data-act="consent-yes">Roziman</button><button class="ghost" data-act="consent-no">Rozi emasman</button></div></div>`;
+  document.body.appendChild(wrap);
+}
+async function giveConsent() {
+  const row = {
+    id: me.id,
+    email: me.email || '',
+    full_name: (me.user_metadata && (me.user_metadata.full_name || me.user_metadata.name)) || '',
+    consent_at: new Date().toISOString()
+  };
+  const { error } = await supa.from('profiles').upsert(row);
+  if (error) return toast('Saqlashda xatolik: ' + error.message);
+  document.getElementById('consent')?.remove();
+  toast('Rahmat! Ma’lumotlaringiz saqlandi');
+}
+function renderPrivacy() {
+  app.innerHTML = `<section class="panel"><h2>Maxfiylik siyosati</h2>
+    <p><b>Qanday ma’lumot yig‘iladi:</b> Google bilan kirganda ism, email va kirish sanasi. Telefon raqami yig‘ilmaydi.</p>
+    <p><b>Nima uchun:</b> foydalanuvchilar sonini va ilova kimlar tomonidan ishlatilayotganini bilish uchun.</p>
+    <p><b>Qayerda saqlanadi:</b> Supabase (Yevropa serveri), faqat ilova egasi ko‘ra oladi.</p>
+    <p><b>Lug‘at va natijalar:</b> serverga yuborilmaydi, faqat sizning qurilmangizda saqlanadi.</p>
+    <p><b>Rozilik:</b> birinchi kirishda "Roziman" tugmasi bosilgunga qadar hech narsa saqlanmaydi. Rozilikdan istalgan vaqtda voz kechish mumkin.</p>
+    <p><b>Ma’lumotni o‘chirish:</b> ilova egasiga email orqali murojaat qiling: @fayzullayev_humoyun1 (Telegram).</p>
+    <div class="row"><a class="btn ghost" href="#/">Orqaga</a></div></section>`;
+}
+async function renderAdmin() {
+  await refreshMe();
+  if (!me || me.email !== ADMIN_EMAIL) {
+    app.innerHTML = '<section class="panel"><p>Bu sahifa faqat admin uchun.</p><div class="row"><a class="btn ghost" href="#/">Orqaga</a></div></section>';
+    return;
+  }
+  const { data, error } = await supa.from('profiles').select('email, full_name, consent_at').order('consent_at', { ascending: false });
+  if (error) { app.innerHTML = `<section class="panel"><p>Xatolik: ${esc(error.message)}</p></section>`; return; }
+  app.innerHTML = `<section class="panel"><h2>Foydalanuvchilar: ${data.length}</h2>
+    <div class="tablewrap"><table><thead><tr><th>Ism</th><th>Email</th><th>Rozilik sanasi</th></tr></thead><tbody>
+    ${data.map(p => `<tr><td>${esc(p.full_name || '')}</td><td>${esc(p.email || '')}</td><td>${p.consent_at ? new Date(p.consent_at).toLocaleString('uz-UZ') : ''}</td></tr>`).join('')}
+    </tbody></table></div>
+    <div class="row"><a class="btn ghost" href="#/">Orqaga</a></div></section>`;
+}
+
 // ---------- Parsing ----------
 const SEP = [/\s+[—–-]\s+/, /\s*:\s*/, /\s*;\s*/, /\s*\|\s*/, /\t/, /\s*,\s*/];
 function parseText(text, swap = false) {
@@ -168,6 +246,8 @@ async function route() {
   if (page === 'edit') return renderEdit(id);
   if (page === 'level') return renderLevel(decodeURIComponent(id));
   if (page === 'stats') return renderStats();
+  if (page === 'privacy') return renderPrivacy();
+  if (page === 'admin') return renderAdmin();
   if (page === 'backup') return renderBackup();
   return renderHome();
 }
@@ -474,6 +554,10 @@ document.addEventListener('click', async e => {
     if (a === 'speak') return speak(curTr);
     if (a === 'next') return postpone();
     if (a === 'front-mode') { frontMode = { uz: 'tr', tr: 'mix', mix: 'uz' }[frontMode]; await DB.setMeta({ id: 'front', v: frontMode }); return route(); }
+    if (a === 'auth') return me ? logout() : loginGoogle();
+    if (a === 'consent-yes') return giveConsent();
+    if (a === 'consent-no') { document.getElementById('consent')?.remove(); return logout(); }
+    if (a === 'consent-close') { document.getElementById('consent')?.remove(); return; }
     if (a === 'sound-toggle') { await setSound(!soundOn); toast(soundOn ? 'Avto ovoz yoqildi' : 'Avto ovoz o‘chirildi'); return; }
     if (a === 'start') return startSession(el.dataset.mode);
     if (a === 'reset') return resetDeck();
@@ -565,9 +649,19 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'ArrowRight' && revealed) postpone();
 });
 
+(function addAcctButton() {
+  const hb = document.querySelector('.hbtns');
+  if (!hb || document.getElementById('acct')) return;
+  const b = document.createElement('button');
+  b.id = 'acct'; b.className = 'ghost'; b.dataset.act = 'auth'; b.textContent = '👤 Kirish';
+  hb.prepend(b);
+})();
+const credit = document.querySelector('.credit');
+if (credit) credit.insertAdjacentHTML('beforeend', ' · <a href="#/privacy">Maxfiylik siyosati</a>');
 if ('speechSynthesis' in window) { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => {}; }
 loadAudio();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+if (sb) refreshMe().then(async () => { updAcct(); await ensureConsent(); });
 initTheme().then(async () => {
   const snd = await DB.meta('sound'); soundOn = snd ? snd.v : true; updSound();
   const fm = await DB.meta('front'); frontMode = fm ? fm.v : 'uz'; route();
