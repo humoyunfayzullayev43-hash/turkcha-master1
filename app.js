@@ -211,6 +211,106 @@ async function renderAdmin() {
     <div class="row"><a class="btn ghost" href="#/">Orqaga</a></div></section>`;
 }
 
+// ---------- Test (quiz) ----------
+const TRMAP = { 'ç': 'c', 'ğ': 'g', 'ı': 'i', 'ö': 'o', 'ş': 's', 'ü': 'u', 'â': 'a', 'î': 'i', 'û': 'u', '’': '', '‘': '', 'ʻ': '' };
+function normW(x) { return String(x).toLowerCase().replace(/[çğıöşüâîû’‘ʻ]/g, c => TRMAP[c]).replace(/[^a-z0-9 ]/g, '').trim(); }
+function levDist(a, b) {
+  if (!a.length) return b.length; if (!b.length) return a.length;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++)
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+function wordSim(a, b) {
+  const x = normW(a), y = normW(b);
+  return 1 - levDist(x, y) / Math.max(x.length, y.length, 1);
+}
+function sharedMeaning(a, b) {
+  const ta = normW(a).split(' ').filter(t => t.length > 2);
+  const tb = normW(b).split(' ').filter(t => t.length > 2);
+  return ta.some(t => tb.includes(t)) ? 1 : 0;
+}
+function makeQ(w, pool, dir) {
+  const ask = dir === 'uz2tr' ? 'uz' : 'tr';
+  const ans = dir === 'uz2tr' ? 'tr' : 'uz';
+  const correct = w[ans];
+  const others = pool.filter(x => x[ans].toLowerCase() !== correct.toLowerCase() && x.tr !== w.tr);
+  const scored = others.map(x => ({
+    v: x[ans],
+    s: wordSim(correct, x[ans]) + 0.3 * sharedMeaning(ans === 'tr' ? w.uz : w.tr, ans === 'tr' ? x.uz : x.tr)
+  })).sort((a, b) => b.s - a.s);
+  const picked = shuffle(scored.slice(0, 6)).slice(0, 3).map(t => t.v);
+  const opts = shuffle([correct, ...picked]);
+  return { prompt: w[ask], opts, correct: opts.indexOf(correct), askLang: ask };
+}
+async function renderQuizStart(id) {
+  const d = await DB.deck(id);
+  if (!d) return location.hash = '#/';
+  app.innerHTML = `<section class="panel"><h2>Test: ${esc(d.name)}</h2>
+    <p class="muted">So‘zlar: ${d.words.length}. Yo‘nalishni tanlang:</p>
+    <div class="modes">
+      <button class="mode" data-act="quiz-go" data-id="${d.id}" data-mode="uz2tr"><b>O‘zbekcha → Turkcha</b><span>Savol o‘zbekcha, javob turkcha</span></button>
+      <button class="mode" data-act="quiz-go" data-id="${d.id}" data-mode="tr2uz"><b>Turkcha → O‘zbekcha</b><span>Savol turkcha, javob o‘zbekcha</span></button>
+      <button class="mode" data-act="quiz-go" data-id="${d.id}" data-mode="mix"><b>Aralash</b><span>Ikkala yo‘nalish tasodifiy</span></button>
+    </div>
+    <div class="row"><a class="btn ghost" href="#/">Orqaga</a></div></section>`;
+}
+async function startQuiz(id, mode) {
+  const d = await DB.deck(id);
+  if (!d || d.words.length < 2) return toast('Test uchun kamida 2 ta so‘z kerak');
+  let pool = d.words;
+  if (pool.length < 4) {
+    const seen = new Set(); pool = [];
+    (await DB.decks()).forEach(x => x.words.forEach(w => {
+      const k = w.tr + '|' + w.uz;
+      if (!seen.has(k)) { seen.add(k); pool.push(w); }
+    }));
+  }
+  if (pool.length < 4) return toast('Test uchun kamida 4 ta so‘z kerak');
+  const qs = shuffle(d.words).map(w => {
+    const dir = mode === 'mix' ? (Math.random() < 0.5 ? 'uz2tr' : 'tr2uz') : mode;
+    return makeQ(w, pool, dir);
+  });
+  window._quiz = { deckId: id, mode, name: d.name, qs, i: 0, score: 0, answered: false };
+  renderQuizQ();
+}
+function renderQuizQ() {
+  const Q = window._quiz;
+  if (!Q) return location.hash = '#/';
+  if (Q.i >= Q.qs.length) {
+    app.innerHTML = `<section class="panel center"><h2>Test yakunlandi</h2>
+      <p>${esc(Q.name)} · To‘g‘ri javoblar: <b>${Q.score}</b> / ${Q.qs.length}</p>
+      <div class="row" style="justify-content:center"><button data-act="quiz-restart">Qayta boshlash</button><a class="btn ghost" href="#/">Bosh sahifa</a></div></section>`;
+    return;
+  }
+  const q = Q.qs[Q.i];
+  Q.answered = false;
+  app.innerHTML = `<section class="study">
+    <div class="progress"><span style="width:${Math.round(Q.i / Q.qs.length * 100)}%"></span></div>
+    <p class="muted">${Q.i + 1} / ${Q.qs.length} · To‘g‘ri: ${Q.score}</p>
+    <div class="card"><div class="front"><small>${q.askLang === 'uz' ? 'O‘ZBEKCHA' : 'TURKCHA'}</small><h2>${esc(q.prompt)}</h2></div></div>
+    <div class="qopts">${q.opts.map((o, k) => `<button class="qopt" data-act="q-ans" data-k="${k}">${esc(o)}</button>`).join('')}</div>
+    <div class="row" style="justify-content:center"><button id="qnext" class="ghost" data-act="q-next" disabled>Keyingi →</button></div>
+    <p class="muted small center"><a href="#/">To‘xtatish</a></p></section>`;
+}
+function quizAnswer(k) {
+  const Q = window._quiz;
+  if (!Q || Q.answered) return;
+  Q.answered = true;
+  const q = Q.qs[Q.i];
+  document.querySelectorAll('.qopt').forEach((b, j) => {
+    b.disabled = true;
+    if (j === q.correct) b.classList.add('ok');
+    else if (j === k) b.classList.add('bad');
+  });
+  if (k === q.correct) Q.score++;
+  document.getElementById('qnext').disabled = false;
+}
+
 // ---------- Parsing ----------
 const SEP = [/\s+[—–-]\s+/, /\s*:\s*/, /\s*;\s*/, /\s*\|\s*/, /\t/, /\s*,\s*/];
 function parseText(text, swap = false) {
@@ -257,6 +357,7 @@ async function route() {
   if (page === 'level') return renderLevel(decodeURIComponent(id));
   if (page === 'stats') return renderStats();
   if (page === 'privacy') return renderPrivacy();
+  if (page === 'quiz') return renderQuizStart(id);
   if (page === 'admin') return renderAdmin();
   if (page === 'backup') return renderBackup();
   return renderHome();
@@ -270,7 +371,7 @@ function deckCard(d) {
     <p>So‘zlar: <b>${n}</b> · O‘zlashtirilgan: <b>${ok}</b></p>
     <div class="progress"><span style="width:${p}%"></span></div>
     <small class="muted">${p}% · ${d.updated ? new Date(d.updated).toLocaleString('uz-UZ') : ''}</small>
-    <div class="row"><a class="btn" href="#/study/${d.id}">Boshlash</a><a class="btn ghost" href="#/edit/${d.id}">Tahrirlash</a><button class="ghost" data-act="copy" data-id="${d.id}">Nusxalash</button><button class="ghost danger" data-act="delete" data-id="${d.id}">O‘chirish</button></div>
+    <div class="row"><a class="btn" href="#/study/${d.id}">Boshlash</a><a class="btn ghost" href="#/edit/${d.id}">Tahrirlash</a><a class="btn ghost" href="#/quiz/${d.id}">Test</a><button class="ghost" data-act="copy" data-id="${d.id}">Nusxalash</button><button class="ghost danger" data-act="delete" data-id="${d.id}">O‘chirish</button></div>
   </article>`;
 }
 
@@ -564,6 +665,10 @@ document.addEventListener('click', async e => {
     if (a === 'speak') return speak(curTr);
     if (a === 'next') return postpone();
     if (a === 'front-mode') { frontMode = { uz: 'tr', tr: 'mix', mix: 'uz' }[frontMode]; await DB.setMeta({ id: 'front', v: frontMode }); return route(); }
+    if (a === 'quiz-go') return startQuiz(el.dataset.id, el.dataset.mode);
+    if (a === 'quiz-restart') return startQuiz(window._quiz.deckId, window._quiz.mode);
+    if (a === 'q-ans') return quizAnswer(+el.dataset.k);
+    if (a === 'q-next') { window._quiz.i++; return renderQuizQ(); }
     if (a === 'auth') return me ? logout() : loginGoogle();
     if (a === 'consent-yes') return giveConsent();
     if (a === 'consent-no') { document.getElementById('consent')?.remove(); return logout(); }
