@@ -243,7 +243,11 @@ function makeQ(w, pool, dir) {
     v: x[ans],
     s: wordSim(correct, x[ans]) + 0.3 * sharedMeaning(ans === 'tr' ? w.uz : w.tr, ans === 'tr' ? x.uz : x.tr)
   })).sort((a, b) => b.s - a.s);
-  const picked = shuffle(scored.slice(0, 6)).slice(0, 3).map(t => t.v);
+  const key = w.tr + '|' + w.uz;
+  const pre = DIST && DIST[key] ? DIST[key].filter(x => x[ans] && x[ans].toLowerCase() !== correct.toLowerCase()) : [];
+  const picked = pre.length >= 3
+    ? shuffle(pre).slice(0, 3).map(x => x[ans])
+    : shuffle(scored.slice(0, 10)).slice(0, 3).map(t => t.v);
   const opts = shuffle([correct, ...picked]);
   return { prompt: w[ask], opts, correct: opts.indexOf(correct), askLang: ask };
 }
@@ -262,14 +266,11 @@ async function renderQuizStart(id) {
 async function startQuiz(id, mode) {
   const d = await DB.deck(id);
   if (!d || d.words.length < 2) return toast('Test uchun kamida 2 ta so‘z kerak');
-  let pool = d.words;
-  if (pool.length < 4) {
-    const seen = new Set(); pool = [];
-    (await DB.decks()).forEach(x => x.words.forEach(w => {
-      const k = w.tr + '|' + w.uz;
-      if (!seen.has(k)) { seen.add(k); pool.push(w); }
-    }));
-  }
+  const seen = new Set(); const pool = [];
+  const add = w => { const k = w.tr + '|' + w.uz; if (!seen.has(k)) { seen.add(k); pool.push(w); } };
+  d.words.forEach(add);
+  (await DB.decks()).forEach(x => x.words.forEach(add));
+  try { (await getShared()).forEach(l => l.units.forEach(u => u.words.forEach(add))); } catch (e) {}
   if (pool.length < 4) return toast('Test uchun kamida 4 ta so‘z kerak');
   const qs = shuffle(d.words).map(w => {
     const dir = mode === 'mix' ? (Math.random() < 0.5 ? 'uz2tr' : 'tr2uz') : mode;
@@ -309,6 +310,10 @@ function quizAnswer(k) {
   });
   if (k === q.correct) Q.score++;
   document.getElementById('qnext').disabled = false;
+  const idx = Q.i;
+  setTimeout(() => {
+    if (window._quiz === Q && Q.i === idx) { Q.i++; renderQuizQ(); }
+  }, 1000);
 }
 
 // ---------- Parsing ----------
@@ -556,6 +561,8 @@ function playOnline(t) {
 function audioName(t) {
   return Array.from(new TextEncoder().encode(t)).map(b => b.toString(16).padStart(2, '0')).join('');
 }
+let DIST = null;
+fetch('distractors.json', { cache: 'force-cache' }).then(r => r.json()).then(j => (DIST = j)).catch(() => {});
 let audioMap = null;
 function loadAudio() {
   if (audioMap) return Promise.resolve(audioMap);
